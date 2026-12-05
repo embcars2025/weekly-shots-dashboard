@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-04T00:51:30.045215+00:00",
-  "refresh_effective_et": "2026-12-03T19:51:23.144634-05:00",
+  "generated_at_utc": "2026-12-05T00:20:59.266992+00:00",
+  "refresh_effective_et": "2026-12-04T19:20:54.633273-05:00",
   "window_end_et": "2026-12-06T23:59:59-05:00",
-  "next_scheduled_refresh_et": "2026-12-04T13:00:00-05:00",
-  "published_eligible_fixture_count": 17
+  "next_scheduled_refresh_et": "2026-12-07T00:00:00-05:00",
+  "published_eligible_fixture_count": 16
 }
