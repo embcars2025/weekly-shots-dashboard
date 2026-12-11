@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T02:15:56.010089+00:00",
+  "generated_at_utc": "2026-12-11T01:18:18.168835+00:00",
   "player_stats": {
     "season": "2026-27",
     "data_cutoff_et": "2026-11-01T00:34:30.561168-04:00",
@@ -663,134 +663,6 @@
             "player": "Youssef Lekhedim",
             "shots": 1,
             "sot": 0
-          }
-        ]
-      },
-      {
-        "league": "La_liga",
-        "team_id": "147",
-        "team": "Athletic Club",
-        "matches_counted": 7,
-        "players": [
-          {
-            "player_id": "8948",
-            "player": "Aitor Paredes",
-            "shots": 2,
-            "sot": 2
-          },
-          {
-            "player_id": "5091",
-            "player": "Alex Berenguer",
-            "shots": 12,
-            "sot": 5
-          },
-          {
-            "player_id": "2498",
-            "player": "Aymeric Laporte",
-            "shots": 3,
-            "sot": 0
-          },
-          {
-            "player_id": "14777",
-            "player": "Beñat Gerenabarrena",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "6766",
-            "player": "Dani Vivian",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "7020",
-            "player": "Gorka Guruzeta",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "12189",
-            "player": "Hugo Rincón",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "2399",
-            "player": "Iñaki Williams",
-            "shots": 16,
-            "sot": 7
-          },
-          {
-            "player_id": "9755",
-            "player": "Inigo Ruiz de Galarreta",
-            "shots": 7,
-            "sot": 1
-          },
-          {
-            "player_id": "9768",
-            "player": "Jesús Areso",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "10352",
-            "player": "Johaneko Louis Jean",
-            "shots": 5,
-            "sot": 0
-          },
-          {
-            "player_id": "13417",
-            "player": "Maroan Sannadi",
-            "shots": 5,
-            "sot": 1
-          },
-          {
-            "player_id": "12263",
-            "player": "Mikel Jauregizar",
-            "shots": 3,
-            "sot": 1
-          },
-          {
-            "player_id": "9825",
-            "player": "Nicolás Serrano",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "9211",
-            "player": "Nico Williams",
-            "shots": 12,
-            "sot": 1
-          },
-          {
-            "player_id": "7779",
-            "player": "Oihan Sancet",
-            "shots": 12,
-            "sot": 3
-          },
-          {
-            "player_id": "13123",
-            "player": "Peio Canales",
-            "shots": 6,
-            "sot": 2
-          },
-          {
-            "player_id": "8765",
-            "player": "Roberto Navarro",
-            "shots": 9,
-            "sot": 5
-          },
-          {
-            "player_id": "5062",
-            "player": "Yeray Álvarez",
-            "shots": 3,
-            "sot": 0
-          },
-          {
-            "player_id": "2229",
-            "player": "Yuri",
-            "shots": 15,
-            "sot": 2
           }
         ]
       },
@@ -3752,227 +3624,12 @@
   },
   "fixtures": [
     {
-      "match_id": "fd-SP1-2026-vallecano-athbilbao",
-      "league": "La_liga",
-      "league_name": "La Liga",
-      "kickoff_utc": "2026-12-09T19:00:00+00:00",
-      "kickoff_et": "2026-12-09T14:00:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
-      "previous_season_label": "2025-26",
-      "home_team": "Rayo Vallecano",
-      "away_team": "Athletic Club",
-      "home_position": 13,
-      "away_position": 8,
-      "home_form": [
-        {
-          "date": "2026-12-05",
-          "venue": "H",
-          "opponent": "Levante",
-          "opponent_position": 18,
-          "score": "2-1",
-          "T": 24.0,
-          "TA": 7.0,
-          "TR": 14.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-28",
-          "venue": "A",
-          "opponent": "Real Betis",
-          "opponent_position": 4,
-          "score": "1-0",
-          "T": 13.0,
-          "TA": 4.0,
-          "TR": 14.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-21",
-          "venue": "H",
-          "opponent": "Valencia",
-          "opponent_position": 15,
-          "score": "0-1",
-          "T": 21.0,
-          "TA": 5.0,
-          "TR": 11.0,
-          "TAR": 2.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-08",
-          "venue": "A",
-          "opponent": "Real Sociedad",
-          "opponent_position": 6,
-          "score": "0-1",
-          "T": 11.0,
-          "TA": 3.0,
-          "TR": 17.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "away_form": [
-        {
-          "date": "2026-11-28",
-          "venue": "A",
-          "opponent": "Malaga",
-          "opponent_position": 20,
-          "score": "4-3",
-          "T": 15.0,
-          "TA": 8.0,
-          "TR": 18.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-20",
-          "venue": "H",
-          "opponent": "Espanyol",
-          "opponent_position": 14,
-          "score": "0-1",
-          "T": 17.0,
-          "TA": 6.0,
-          "TR": 6.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-07",
-          "venue": "A",
-          "opponent": "Osasuna",
-          "opponent_position": 11,
-          "score": "1-1",
-          "T": 16.0,
-          "TA": 4.0,
-          "TR": 17.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-01",
-          "venue": "H",
-          "opponent": "Real Sociedad",
-          "opponent_position": 6,
-          "score": "2-1",
-          "T": 13.0,
-          "TA": 3.0,
-          "TR": 14.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "home_averages": {
-        "T": 17.25,
-        "TA": 4.75,
-        "TR": 14.0,
-        "TAR": 3.5
-      },
-      "away_averages": {
-        "T": 15.25,
-        "TA": 5.25,
-        "TR": 13.75,
-        "TAR": 4.5
-      },
-      "h2h": [
-        {
-          "date": "2025-08-25",
-          "fixture": "Athletic Club vs Rayo Vallecano",
-          "score": "1-0",
-          "home_team": "Athletic Club",
-          "away_team": "Rayo Vallecano",
-          "team_a_T": 6.0,
-          "team_a_TA": 1.0,
-          "team_b_T": 11.0,
-          "team_b_TA": 4.0,
-          "same_venue": false
-        },
-        {
-          "date": "2026-02-28",
-          "fixture": "Rayo Vallecano vs Athletic Club",
-          "score": "1-1",
-          "home_team": "Rayo Vallecano",
-          "away_team": "Athletic Club",
-          "team_a_T": 15.0,
-          "team_a_TA": 7.0,
-          "team_b_T": 8.0,
-          "team_b_TA": 2.0,
-          "same_venue": true
-        }
-      ],
-      "home_components": {
-        "current_form": {
-          "T": 17.25,
-          "TA": 4.75,
-          "TR": 14.0,
-          "TAR": 3.5
-        },
-        "same_venue_h2h": {
-          "T": 15.0,
-          "TA": 7.0
-        },
-        "two_h2h_average": {
-          "T": 10.5,
-          "TA": 4.0
-        }
-      },
-      "away_components": {
-        "current_form": {
-          "T": 15.25,
-          "TA": 5.25,
-          "TR": 13.75,
-          "TAR": 4.5
-        },
-        "same_venue_h2h": {
-          "T": 8.0,
-          "TA": 2.0
-        },
-        "two_h2h_average": {
-          "T": 9.5,
-          "TA": 3.0
-        }
-      },
-      "components": {
-        "T1": 32.5,
-        "TA1": 10.0,
-        "T2": 23.0,
-        "TA2": 9.0,
-        "T3": 20.0,
-        "TA3": 7.0
-      },
-      "forecasts": {
-        "home_shots": 14.25,
-        "away_shots": 10.916666666666666,
-        "combined_shots": 25.166666666666668,
-        "home_sot": 5.25,
-        "away_sot": 3.4166666666666665,
-        "combined_sot": 8.666666666666666
-      }
-    },
-    {
       "match_id": "fd-F1-2026-auxerre-toulouse",
       "league": "Ligue_1",
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-11T19:45:00+00:00",
       "kickoff_et": "2026-12-11T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Auxerre",
       "away_team": "Toulouse",
@@ -4187,7 +3844,7 @@
       "league_name": "La Liga",
       "kickoff_utc": "2026-12-11T20:00:00+00:00",
       "kickoff_et": "2026-12-11T15:00:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Elche",
       "away_team": "Sevilla",
@@ -4270,7 +3927,7 @@
           "date": "2026-11-29",
           "venue": "A",
           "opponent": "Real Sociedad",
-          "opponent_position": 6,
+          "opponent_position": 7,
           "score": "4-2",
           "T": 9.0,
           "TA": 7.0,
@@ -4402,7 +4059,7 @@
       "league_name": "La Liga",
       "kickoff_utc": "2026-12-12T13:00:00+00:00",
       "kickoff_et": "2026-12-12T08:00:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Levante",
       "away_team": "Alaves",
@@ -4617,7 +4274,7 @@
       "league_name": "Premier League",
       "kickoff_utc": "2026-12-12T15:00:00+00:00",
       "kickoff_et": "2026-12-12T10:00:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Fulham",
       "away_team": "Brentford",
@@ -4832,18 +4489,18 @@
       "league_name": "La Liga",
       "kickoff_utc": "2026-12-12T15:15:00+00:00",
       "kickoff_et": "2026-12-12T10:15:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Villarreal",
       "away_team": "Rayo Vallecano",
-      "home_position": 7,
+      "home_position": 8,
       "away_position": 13,
       "home_form": [
         {
           "date": "2026-12-05",
           "venue": "H",
           "opponent": "Real Sociedad",
-          "opponent_position": 6,
+          "opponent_position": 7,
           "score": "3-1",
           "T": 19.0,
           "TA": 7.0,
@@ -4943,7 +4600,7 @@
           "date": "2026-11-08",
           "venue": "A",
           "opponent": "Real Sociedad",
-          "opponent_position": 6,
+          "opponent_position": 7,
           "score": "0-1",
           "T": 11.0,
           "TA": 3.0,
@@ -5047,7 +4704,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2026-12-12T17:00:00+00:00",
       "kickoff_et": "2026-12-12T12:00:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lecce",
       "away_team": "Sassuolo",
@@ -5262,7 +4919,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-12T19:45:00+00:00",
       "kickoff_et": "2026-12-12T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Angers",
       "away_team": "Strasbourg",
@@ -5477,7 +5134,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-12T19:45:00+00:00",
       "kickoff_et": "2026-12-12T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Nice",
       "away_team": "Lens",
@@ -5692,7 +5349,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2026-12-12T19:45:00+00:00",
       "kickoff_et": "2026-12-12T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Como",
       "away_team": "Bologna",
@@ -5907,7 +5564,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2026-12-13T11:30:00+00:00",
       "kickoff_et": "2026-12-13T06:30:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lazio",
       "away_team": "Roma",
@@ -6122,7 +5779,7 @@
       "league_name": "Premier League",
       "kickoff_utc": "2026-12-13T14:00:00+00:00",
       "kickoff_et": "2026-12-13T09:00:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Brighton",
       "away_team": "Everton",
@@ -6337,7 +5994,7 @@
       "league_name": "Premier League",
       "kickoff_utc": "2026-12-13T14:00:00+00:00",
       "kickoff_et": "2026-12-13T09:00:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Sunderland",
       "away_team": "Nottingham Forest",
@@ -6552,7 +6209,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-13T14:00:00+00:00",
       "kickoff_et": "2026-12-13T09:00:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lorient",
       "away_team": "Lille",
@@ -6767,7 +6424,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-13T16:15:00+00:00",
       "kickoff_et": "2026-12-13T11:15:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Rennes",
       "away_team": "Monaco",
@@ -6982,18 +6639,18 @@
       "league_name": "La Liga",
       "kickoff_utc": "2026-12-13T17:30:00+00:00",
       "kickoff_et": "2026-12-13T12:30:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Real Sociedad",
       "away_team": "Getafe",
-      "home_position": 6,
+      "home_position": 7,
       "away_position": 17,
       "home_form": [
         {
           "date": "2026-12-05",
           "venue": "A",
           "opponent": "Villarreal",
-          "opponent_position": 7,
+          "opponent_position": 8,
           "score": "1-3",
           "T": 12.0,
           "TA": 2.0,
@@ -7065,7 +6722,7 @@
           "date": "2026-11-08",
           "venue": "A",
           "opponent": "Villarreal",
-          "opponent_position": 7,
+          "opponent_position": 8,
           "score": "0-2",
           "T": 9.0,
           "TA": 1.0,
@@ -7197,7 +6854,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-13T19:45:00+00:00",
       "kickoff_et": "2026-12-13T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-08T21:15:50.757197-05:00",
+      "data_cutoff_et": "2026-12-10T20:17:16.729640-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lyon",
       "away_team": "Marseille",
