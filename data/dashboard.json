@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T01:19:24.109805+00:00",
+  "generated_at_utc": "2026-12-12T04:29:09.036049+00:00",
   "player_stats": {
     "season": "2026-27",
     "data_cutoff_et": "2026-11-01T00:34:30.561168-04:00",
@@ -668,134 +668,6 @@
       },
       {
         "league": "La_liga",
-        "team_id": "207",
-        "team": "Elche",
-        "matches_counted": 8,
-        "players": [
-          {
-            "player_id": "14931",
-            "player": "Abiel Osorio",
-            "shots": 6,
-            "sot": 2
-          },
-          {
-            "player_id": "13838",
-            "player": "Ali Houary",
-            "shots": 4,
-            "sot": 2
-          },
-          {
-            "player_id": "12870",
-            "player": "Buba Sangaré",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "13837",
-            "player": "David Affengruber",
-            "shots": 4,
-            "sot": 0
-          },
-          {
-            "player_id": "2057",
-            "player": "Ezequiel Ponce",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "11362",
-            "player": "Facundo Buonanotte",
-            "shots": 6,
-            "sot": 3
-          },
-          {
-            "player_id": "13841",
-            "player": "Federico Redondo",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "8271",
-            "player": "Fernando Niño",
-            "shots": 15,
-            "sot": 9
-          },
-          {
-            "player_id": "8230",
-            "player": "German Valera",
-            "shots": 4,
-            "sot": 2
-          },
-          {
-            "player_id": "6750",
-            "player": "Gonzalo Villar",
-            "shots": 7,
-            "sot": 5
-          },
-          {
-            "player_id": "14555",
-            "player": "Javier Morcillo",
-            "shots": 3,
-            "sot": 2
-          },
-          {
-            "player_id": "14400",
-            "player": "Lucas Cepeda",
-            "shots": 13,
-            "sot": 8
-          },
-          {
-            "player_id": "13839",
-            "player": "Marc Aguado",
-            "shots": 3,
-            "sot": 1
-          },
-          {
-            "player_id": "13840",
-            "player": "Martim Neto",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "2353",
-            "player": "Pedro Bigas",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "15066",
-            "player": "Roy Revivo",
-            "shots": 3,
-            "sot": 1
-          },
-          {
-            "player_id": "10067",
-            "player": "Rubén Sánchez",
-            "shots": 3,
-            "sot": 0
-          },
-          {
-            "player_id": "8895",
-            "player": "Tete Morente",
-            "shots": 6,
-            "sot": 0
-          },
-          {
-            "player_id": "3425",
-            "player": "Thomas Lemar",
-            "shots": 7,
-            "sot": 2
-          },
-          {
-            "player_id": "8972",
-            "player": "Victor Chust",
-            "shots": 5,
-            "sot": 1
-          }
-        ]
-      },
-      {
-        "league": "La_liga",
         "team_id": "142",
         "team": "Getafe",
         "matches_counted": 9,
@@ -1248,128 +1120,6 @@
       },
       {
         "league": "La_liga",
-        "team_id": "138",
-        "team": "Sevilla",
-        "matches_counted": 7,
-        "players": [
-          {
-            "player_id": "13600",
-            "player": "Andrés Castrín",
-            "shots": 4,
-            "sot": 1
-          },
-          {
-            "player_id": "8694",
-            "player": "Chidera Ejuke",
-            "shots": 3,
-            "sot": 2
-          },
-          {
-            "player_id": "9444",
-            "player": "Felix Correia",
-            "shots": 6,
-            "sot": 3
-          },
-          {
-            "player_id": "11343",
-            "player": "Gabriel Suazo",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "8425",
-            "player": "Giorgi Kochorashvili",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "12305",
-            "player": "Isaac Romero",
-            "shots": 8,
-            "sot": 3
-          },
-          {
-            "player_id": "5179",
-            "player": "Jon Guridi",
-            "shots": 3,
-            "sot": 2
-          },
-          {
-            "player_id": "9218",
-            "player": "Juan Iglesias",
-            "shots": 6,
-            "sot": 4
-          },
-          {
-            "player_id": "10334",
-            "player": "Kike Salas",
-            "shots": 6,
-            "sot": 4
-          },
-          {
-            "player_id": "13057",
-            "player": "Lucas Stassin",
-            "shots": 8,
-            "sot": 4
-          },
-          {
-            "player_id": "8165",
-            "player": "Lucien Agoume",
-            "shots": 4,
-            "sot": 0
-          },
-          {
-            "player_id": "11266",
-            "player": "Manu Bueno",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "13823",
-            "player": "Miguel Sierra",
-            "shots": 9,
-            "sot": 2
-          },
-          {
-            "player_id": "14607",
-            "player": "Nico Guillén",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "13615",
-            "player": "Oso",
-            "shots": 4,
-            "sot": 1
-          },
-          {
-            "player_id": "12742",
-            "player": "Peque",
-            "shots": 3,
-            "sot": 2
-          },
-          {
-            "player_id": "14683",
-            "player": "Robbie Ure",
-            "shots": 7,
-            "sot": 1
-          },
-          {
-            "player_id": "7810",
-            "player": "Ruben Vargas",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "6945",
-            "player": "Youssouf Fofana",
-            "shots": 8,
-            "sot": 3
-          }
-        ]
-      },
-      {
-        "league": "La_liga",
         "team_id": "154",
         "team": "Villarreal",
         "matches_counted": 8,
@@ -1608,128 +1358,6 @@
             "player_id": "10517",
             "player": "Yassin Belkhdim",
             "shots": 2,
-            "sot": 0
-          }
-        ]
-      },
-      {
-        "league": "Ligue_1",
-        "team_id": "275",
-        "team": "Auxerre",
-        "matches_counted": 8,
-        "players": [
-          {
-            "player_id": "13076",
-            "player": "Aristide Zossou",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "14785",
-            "player": "Arthur Piedfort",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "934",
-            "player": "Axel Tuanzebe",
-            "shots": 4,
-            "sot": 1
-          },
-          {
-            "player_id": "9912",
-            "player": "Cameron Archer",
-            "shots": 14,
-            "sot": 7
-          },
-          {
-            "player_id": "14784",
-            "player": "Christ Makosso",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "12824",
-            "player": "Clément Akpa",
-            "shots": 3,
-            "sot": 1
-          },
-          {
-            "player_id": "13888",
-            "player": "Danny Namaso",
-            "shots": 17,
-            "sot": 7
-          },
-          {
-            "player_id": "13985",
-            "player": "Elikya Legros",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "11789",
-            "player": "Josué Casimir",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "10818",
-            "player": "Kévin Danois",
-            "shots": 7,
-            "sot": 2
-          },
-          {
-            "player_id": "14628",
-            "player": "Lamfia Dioubaté",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "13793",
-            "player": "Lamine Sy",
-            "shots": 6,
-            "sot": 2
-          },
-          {
-            "player_id": "9274",
-            "player": "Naouirou Ahamada",
-            "shots": 7,
-            "sot": 3
-          },
-          {
-            "player_id": "10284",
-            "player": "Pierre Ekwah",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "14786",
-            "player": "Rayan Mandengue",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "11065",
-            "player": "Remy Labeau Lascary",
-            "shots": 9,
-            "sot": 6
-          },
-          {
-            "player_id": "6420",
-            "player": "Romain Faivre",
-            "shots": 14,
-            "sot": 8
-          },
-          {
-            "player_id": "8703",
-            "player": "Sinaly Diomande",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "12825",
-            "player": "Theo Bair",
-            "shots": 1,
             "sot": 0
           }
         ]
@@ -2791,116 +2419,6 @@
         ]
       },
       {
-        "league": "Ligue_1",
-        "team_id": "174",
-        "team": "Toulouse",
-        "matches_counted": 8,
-        "players": [
-          {
-            "player_id": "13757",
-            "player": "Alexis Vossah",
-            "shots": 3,
-            "sot": 0
-          },
-          {
-            "player_id": "12045",
-            "player": "Aron Dønnum",
-            "shots": 2,
-            "sot": 2
-          },
-          {
-            "player_id": "12855",
-            "player": "Casper Tengstedt",
-            "shots": 22,
-            "sot": 8
-          },
-          {
-            "player_id": "14841",
-            "player": "Christ Tapé",
-            "shots": 6,
-            "sot": 2
-          },
-          {
-            "player_id": "11777",
-            "player": "Cristian Cásseres Jr.",
-            "shots": 7,
-            "sot": 1
-          },
-          {
-            "player_id": "13608",
-            "player": "Ilyas Azizi",
-            "shots": 9,
-            "sot": 1
-          },
-          {
-            "player_id": "14840",
-            "player": "Ismaïl Diallo",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "14435",
-            "player": "Jacen Russell-Rowe",
-            "shots": 13,
-            "sot": 6
-          },
-          {
-            "player_id": "13918",
-            "player": "Julián Vignolo",
-            "shots": 4,
-            "sot": 1
-          },
-          {
-            "player_id": "5352",
-            "player": "Niklas Schmidt",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "15029",
-            "player": "Niko Sigur",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "12598",
-            "player": "Rafik Messali",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "10788",
-            "player": "Rasmus Nicolaisen",
-            "shots": 4,
-            "sot": 0
-          },
-          {
-            "player_id": "13756",
-            "player": "Santiago Hidalgo",
-            "shots": 9,
-            "sot": 5
-          },
-          {
-            "player_id": "14843",
-            "player": "Sion Oppong",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "14842",
-            "player": "Thomas Jørgensen",
-            "shots": 15,
-            "sot": 6
-          },
-          {
-            "player_id": "6874",
-            "player": "Yann Gboho",
-            "shots": 2,
-            "sot": 0
-          }
-        ]
-      },
-      {
         "league": "Serie_A",
         "team_id": "97",
         "team": "Bologna",
@@ -3624,442 +3142,12 @@
   },
   "fixtures": [
     {
-      "match_id": "fd-F1-2026-auxerre-toulouse",
-      "league": "Ligue_1",
-      "league_name": "Ligue 1",
-      "kickoff_utc": "2026-12-11T19:45:00+00:00",
-      "kickoff_et": "2026-12-11T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
-      "previous_season_label": "2025-26",
-      "home_team": "Auxerre",
-      "away_team": "Toulouse",
-      "home_position": 15,
-      "away_position": 12,
-      "home_form": [
-        {
-          "date": "2026-12-05",
-          "venue": "A",
-          "opponent": "Lille",
-          "opponent_position": 6,
-          "score": "1-1",
-          "T": 8.0,
-          "TA": 3.0,
-          "TR": 32.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-21",
-          "venue": "A",
-          "opponent": "Monaco",
-          "opponent_position": 5,
-          "score": "1-1",
-          "T": 6.0,
-          "TA": 2.0,
-          "TR": 15.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-07",
-          "venue": "H",
-          "opponent": "Paris FC",
-          "opponent_position": 3,
-          "score": "0-1",
-          "T": 7.0,
-          "TA": 2.0,
-          "TR": 10.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-10-25",
-          "venue": "H",
-          "opponent": "Le Mans",
-          "opponent_position": 13,
-          "score": "1-1",
-          "T": 13.0,
-          "TA": 5.0,
-          "TR": 11.0,
-          "TAR": 1.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "away_form": [
-        {
-          "date": "2026-11-29",
-          "venue": "H",
-          "opponent": "Rennes",
-          "opponent_position": 9,
-          "score": "3-2",
-          "T": 9.0,
-          "TA": 4.0,
-          "TR": 22.0,
-          "TAR": 7.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-21",
-          "venue": "A",
-          "opponent": "Lens",
-          "opponent_position": 11,
-          "score": "1-1",
-          "T": 9.0,
-          "TA": 5.0,
-          "TR": 22.0,
-          "TAR": 8.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-06",
-          "venue": "H",
-          "opponent": "Strasbourg",
-          "opponent_position": 14,
-          "score": "3-1",
-          "T": 10.0,
-          "TA": 5.0,
-          "TR": 9.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-01",
-          "venue": "A",
-          "opponent": "Marseille",
-          "opponent_position": 2,
-          "score": "0-2",
-          "T": 14.0,
-          "TA": 7.0,
-          "TR": 13.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "home_averages": {
-        "T": 8.5,
-        "TA": 3.0,
-        "TR": 17.0,
-        "TAR": 3.25
-      },
-      "away_averages": {
-        "T": 10.5,
-        "TA": 5.25,
-        "TR": 16.5,
-        "TAR": 5.5
-      },
-      "h2h": [
-        {
-          "date": "2025-09-21",
-          "fixture": "Auxerre vs Toulouse",
-          "score": "1-0",
-          "home_team": "Auxerre",
-          "away_team": "Toulouse",
-          "team_a_T": 6.0,
-          "team_a_TA": 1.0,
-          "team_b_T": 13.0,
-          "team_b_TA": 3.0,
-          "same_venue": true
-        },
-        {
-          "date": "2026-02-01",
-          "fixture": "Toulouse vs Auxerre",
-          "score": "0-0",
-          "home_team": "Toulouse",
-          "away_team": "Auxerre",
-          "team_a_T": 8.0,
-          "team_a_TA": 2.0,
-          "team_b_T": 12.0,
-          "team_b_TA": 4.0,
-          "same_venue": false
-        }
-      ],
-      "home_components": {
-        "current_form": {
-          "T": 8.5,
-          "TA": 3.0,
-          "TR": 17.0,
-          "TAR": 3.25
-        },
-        "same_venue_h2h": {
-          "T": 6.0,
-          "TA": 1.0
-        },
-        "two_h2h_average": {
-          "T": 7.0,
-          "TA": 1.5
-        }
-      },
-      "away_components": {
-        "current_form": {
-          "T": 10.5,
-          "TA": 5.25,
-          "TR": 16.5,
-          "TAR": 5.5
-        },
-        "same_venue_h2h": {
-          "T": 13.0,
-          "TA": 3.0
-        },
-        "two_h2h_average": {
-          "T": 12.5,
-          "TA": 3.5
-        }
-      },
-      "components": {
-        "T1": 19.0,
-        "TA1": 8.25,
-        "T2": 19.0,
-        "TA2": 4.0,
-        "T3": 19.5,
-        "TA3": 5.0
-      },
-      "forecasts": {
-        "home_shots": 7.166666666666667,
-        "away_shots": 12.0,
-        "combined_shots": 19.166666666666668,
-        "home_sot": 1.8333333333333333,
-        "away_sot": 3.9166666666666665,
-        "combined_sot": 5.75
-      }
-    },
-    {
-      "match_id": "fd-SP1-2026-elche-sevilla",
-      "league": "La_liga",
-      "league_name": "La Liga",
-      "kickoff_utc": "2026-12-11T20:00:00+00:00",
-      "kickoff_et": "2026-12-11T15:00:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
-      "previous_season_label": "2025-26",
-      "home_team": "Elche",
-      "away_team": "Sevilla",
-      "home_position": 19,
-      "away_position": 5,
-      "home_form": [
-        {
-          "date": "2026-12-06",
-          "venue": "A",
-          "opponent": "Osasuna",
-          "opponent_position": 11,
-          "score": "0-2",
-          "T": 15.0,
-          "TA": 4.0,
-          "TR": 11.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-23",
-          "venue": "A",
-          "opponent": "Levante",
-          "opponent_position": 18,
-          "score": "1-1",
-          "T": 4.0,
-          "TA": 2.0,
-          "TR": 18.0,
-          "TAR": 2.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-08",
-          "venue": "H",
-          "opponent": "Real Betis",
-          "opponent_position": 4,
-          "score": "0-2",
-          "T": 13.0,
-          "TA": 1.0,
-          "TR": 18.0,
-          "TAR": 9.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-01",
-          "venue": "H",
-          "opponent": "Valencia",
-          "opponent_position": 15,
-          "score": "0-1",
-          "T": 16.0,
-          "TA": 3.0,
-          "TR": 5.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "away_form": [
-        {
-          "date": "2026-12-07",
-          "venue": "H",
-          "opponent": "Malaga",
-          "opponent_position": 20,
-          "score": "6-1",
-          "T": 17.0,
-          "TA": 9.0,
-          "TR": 9.0,
-          "TAR": 1.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-29",
-          "venue": "A",
-          "opponent": "Real Sociedad",
-          "opponent_position": 7,
-          "score": "4-2",
-          "T": 9.0,
-          "TA": 7.0,
-          "TR": 20.0,
-          "TAR": 9.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-21",
-          "venue": "H",
-          "opponent": "Real Betis",
-          "opponent_position": 4,
-          "score": "1-1",
-          "T": 25.0,
-          "TA": 6.0,
-          "TR": 6.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-06",
-          "venue": "H",
-          "opponent": "Alaves",
-          "opponent_position": 9,
-          "score": "0-0",
-          "T": 13.0,
-          "TA": 3.0,
-          "TR": 9.0,
-          "TAR": 2.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "home_averages": {
-        "T": 12.0,
-        "TA": 2.5,
-        "TR": 13.0,
-        "TAR": 4.5
-      },
-      "away_averages": {
-        "T": 16.0,
-        "TA": 6.25,
-        "TR": 11.0,
-        "TAR": 3.75
-      },
-      "h2h": [
-        {
-          "date": "2025-09-12",
-          "fixture": "Sevilla vs Elche",
-          "score": "2-2",
-          "home_team": "Sevilla",
-          "away_team": "Elche",
-          "team_a_T": 5.0,
-          "team_a_TA": 2.0,
-          "team_b_T": 7.0,
-          "team_b_TA": 3.0,
-          "same_venue": false
-        },
-        {
-          "date": "2026-01-19",
-          "fixture": "Elche vs Sevilla",
-          "score": "2-2",
-          "home_team": "Elche",
-          "away_team": "Sevilla",
-          "team_a_T": 10.0,
-          "team_a_TA": 5.0,
-          "team_b_T": 25.0,
-          "team_b_TA": 8.0,
-          "same_venue": true
-        }
-      ],
-      "home_components": {
-        "current_form": {
-          "T": 12.0,
-          "TA": 2.5,
-          "TR": 13.0,
-          "TAR": 4.5
-        },
-        "same_venue_h2h": {
-          "T": 10.0,
-          "TA": 5.0
-        },
-        "two_h2h_average": {
-          "T": 7.5,
-          "TA": 3.5
-        }
-      },
-      "away_components": {
-        "current_form": {
-          "T": 16.0,
-          "TA": 6.25,
-          "TR": 11.0,
-          "TAR": 3.75
-        },
-        "same_venue_h2h": {
-          "T": 25.0,
-          "TA": 8.0
-        },
-        "two_h2h_average": {
-          "T": 16.0,
-          "TA": 5.5
-        }
-      },
-      "components": {
-        "T1": 28.0,
-        "TA1": 8.75,
-        "T2": 35.0,
-        "TA2": 13.0,
-        "T3": 23.5,
-        "TA3": 9.0
-      },
-      "forecasts": {
-        "home_shots": 9.833333333333334,
-        "away_shots": 19.0,
-        "combined_shots": 28.833333333333332,
-        "home_sot": 3.6666666666666665,
-        "away_sot": 6.583333333333333,
-        "combined_sot": 10.25
-      }
-    },
-    {
       "match_id": "fd-SP1-2026-levante-alaves",
       "league": "La_liga",
       "league_name": "La Liga",
       "kickoff_utc": "2026-12-12T13:00:00+00:00",
       "kickoff_et": "2026-12-12T08:00:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Levante",
       "away_team": "Alaves",
@@ -4274,7 +3362,7 @@
       "league_name": "Premier League",
       "kickoff_utc": "2026-12-12T15:00:00+00:00",
       "kickoff_et": "2026-12-12T10:00:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Fulham",
       "away_team": "Brentford",
@@ -4489,7 +3577,7 @@
       "league_name": "La Liga",
       "kickoff_utc": "2026-12-12T15:15:00+00:00",
       "kickoff_et": "2026-12-12T10:15:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Villarreal",
       "away_team": "Rayo Vallecano",
@@ -4704,7 +3792,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2026-12-12T17:00:00+00:00",
       "kickoff_et": "2026-12-12T12:00:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lecce",
       "away_team": "Sassuolo",
@@ -4919,7 +4007,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-12T19:45:00+00:00",
       "kickoff_et": "2026-12-12T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Angers",
       "away_team": "Strasbourg",
@@ -5134,7 +4222,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-12T19:45:00+00:00",
       "kickoff_et": "2026-12-12T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Nice",
       "away_team": "Lens",
@@ -5349,7 +4437,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2026-12-12T19:45:00+00:00",
       "kickoff_et": "2026-12-12T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Como",
       "away_team": "Bologna",
@@ -5564,7 +4652,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2026-12-13T11:30:00+00:00",
       "kickoff_et": "2026-12-13T06:30:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lazio",
       "away_team": "Roma",
@@ -5779,7 +4867,7 @@
       "league_name": "Premier League",
       "kickoff_utc": "2026-12-13T14:00:00+00:00",
       "kickoff_et": "2026-12-13T09:00:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Brighton",
       "away_team": "Everton",
@@ -5994,7 +5082,7 @@
       "league_name": "Premier League",
       "kickoff_utc": "2026-12-13T14:00:00+00:00",
       "kickoff_et": "2026-12-13T09:00:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Sunderland",
       "away_team": "Nottingham Forest",
@@ -6209,7 +5297,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-13T14:00:00+00:00",
       "kickoff_et": "2026-12-13T09:00:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lorient",
       "away_team": "Lille",
@@ -6424,7 +5512,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-13T16:15:00+00:00",
       "kickoff_et": "2026-12-13T11:15:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Rennes",
       "away_team": "Monaco",
@@ -6639,7 +5727,7 @@
       "league_name": "La Liga",
       "kickoff_utc": "2026-12-13T17:30:00+00:00",
       "kickoff_et": "2026-12-13T12:30:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Real Sociedad",
       "away_team": "Getafe",
@@ -6854,7 +5942,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2026-12-13T19:45:00+00:00",
       "kickoff_et": "2026-12-13T14:45:00-05:00",
-      "data_cutoff_et": "2026-12-10T20:19:19.726055-05:00",
+      "data_cutoff_et": "2026-12-11T23:29:04.409743-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lyon",
       "away_team": "Marseille",
