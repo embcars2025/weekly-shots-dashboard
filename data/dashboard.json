@@ -1,760 +1,3369 @@
 {
-  "generated_at_utc": "2026-12-25T22:16:52.715904+00:00",
+  "generated_at_utc": "2026-12-28T13:53:21.280255+00:00",
   "player_stats": {
     "season": "2026-27",
-    "data_cutoff_et": "2026-10-30T21:53:31.570410-04:00",
-    "scope": "Tiros por jugador de Understat congelados en la última actualización de cada equipo (entre el 18/10/2026 y el 30/10/2026), porque Understat está en mantenimiento; no incluyen partidos posteriores. Solo cuentan los partidos conservados que no involucran a clubes excluidos.",
+    "data_cutoff_et": "2026-11-01T00:34:30.561168-04:00",
+    "scope": "Tiros por jugador de Understat congelados en la última actualización de cada equipo (entre el 23/10/2026 y el 01/11/2026), porque Understat está en mantenimiento; no incluyen partidos posteriores. Solo cuentan los partidos conservados que no involucran a clubes excluidos.",
     "teams": [
       {
-        "league": "EPL",
-        "team_id": "71",
-        "team": "Aston Villa",
-        "matches_counted": 6,
+        "league": "La_liga",
+        "team_id": "151",
+        "team": "Levante",
+        "matches_counted": 7,
         "players": [
           {
-            "player_id": "14446",
-            "player": "Alysson Edward",
+            "player_id": "10319",
+            "player": "Adrián De la Fuente",
+            "shots": 14,
+            "sot": 5
+          },
+          {
+            "player_id": "3237",
+            "player": "Aissa Mandi",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13035",
+            "player": "Daniel Requena",
+            "shots": 2,
+            "sot": 2
+          },
+          {
+            "player_id": "14701",
+            "player": "Enzo Bardeli",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "10930",
+            "player": "Etta Eyong",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "9520",
+            "player": "Hugo Sotelo",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14917",
+            "player": "Ifeanyi Ndukwe",
             "shots": 1,
             "sot": 1
           },
           {
-            "player_id": "5789",
-            "player": "Boubacar Kamara",
+            "player_id": "9275",
+            "player": "Iván Romero",
+            "shots": 14,
+            "sot": 5
+          },
+          {
+            "player_id": "257",
+            "player": "Jeremy Toljan",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "9466",
+            "player": "Jon Ander Olasagasti",
+            "shots": 7,
+            "sot": 3
+          },
+          {
+            "player_id": "7605",
+            "player": "Manuel Sánchez",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13772",
+            "player": "Nacho Pérez",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "8764",
+            "player": "Oriol Rey",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13770",
+            "player": "Paco Cortés",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "14342",
+            "player": "Petar Ratkov",
             "shots": 2,
             "sot": 0
           },
           {
-            "player_id": "2203",
-            "player": "Emiliano Buendía",
+            "player_id": "13767",
+            "player": "Roger Brugué",
             "shots": 13,
-            "sot": 2
+            "sot": 3
           },
           {
-            "player_id": "14193",
-            "player": "George Hemmings",
+            "player_id": "14393",
+            "player": "Thiago Fernández",
+            "shots": 11,
+            "sot": 1
+          },
+          {
+            "player_id": "8500",
+            "player": "Víctor García",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14983",
+            "player": "Yanis Musuayi",
+            "shots": 1,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "La_liga",
+        "team_id": "157",
+        "team": "Osasuna",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "12790",
+            "player": "Abel Bretones",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "8424",
+            "player": "Aimar Oroz",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "7604",
+            "player": "Alejandro Catena",
             "shots": 1,
             "sot": 1
           },
           {
-            "player_id": "11807",
-            "player": "Ian Maatsen",
+            "player_id": "1235",
+            "player": "Ante Budimir",
+            "shots": 24,
+            "sot": 13
+          },
+          {
+            "player_id": "12537",
+            "player": "Asier Osambela",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "12893",
+            "player": "Enzo Boyomo",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "12472",
+            "player": "Iñigo Arguibide",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "11395",
+            "player": "Iker Muñoz",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "14915",
+            "player": "Jonathan Dubasin",
+            "shots": 9,
+            "sot": 5
+          },
+          {
+            "player_id": "7857",
+            "player": "Jon Moncayola",
             "shots": 3,
             "sot": 1
           },
           {
-            "player_id": "12733",
-            "player": "Ibrahim Mbaye",
-            "shots": 5,
+            "player_id": "10858",
+            "player": "Jorge Herrando",
+            "shots": 2,
             "sot": 2
           },
           {
-            "player_id": "13102",
-            "player": "Johan Manzambi",
-            "shots": 14,
-            "sot": 4
-          },
-          {
-            "player_id": "7723",
-            "player": "John McGinn",
+            "player_id": "5140",
+            "player": "Kike Barja",
             "shots": 5,
-            "sot": 3
+            "sot": 1
           },
           {
-            "player_id": "335",
-            "player": "Leon Goretzka",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "8872",
-            "player": "Matteo Ruggeri",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "8864",
-            "player": "Matthew Cash",
+            "player_id": "7050",
+            "player": "Lucas Torró",
             "shots": 2,
             "sot": 0
           },
           {
-            "player_id": "10048",
-            "player": "Nicolas Jackson",
+            "player_id": "13849",
+            "player": "Mauro Echegoyen",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "8042",
+            "player": "Raul García",
+            "shots": 12,
+            "sot": 5
+          },
+          {
+            "player_id": "8584",
+            "player": "Raul Moro",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "2183",
+            "player": "Rubén García",
+            "shots": 10,
+            "sot": 4
+          },
+          {
+            "player_id": "5615",
+            "player": "Valentin Rosier",
+            "shots": 1,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "La_liga",
+        "team_id": "140",
+        "team": "Real Sociedad",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "7306",
+            "player": "Aihen Muñoz",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13483",
+            "player": "Alex Marchal",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "7308",
+            "player": "Ander Barrenetxea",
+            "shots": 9,
+            "sot": 3
+          },
+          {
+            "player_id": "8760",
+            "player": "Arsen Zakharyan",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "9465",
+            "player": "Beñat Turrientes",
+            "shots": 4,
+            "sot": 3
+          },
+          {
+            "player_id": "2478",
+            "player": "Carlos Soler",
+            "shots": 7,
+            "sot": 3
+          },
+          {
+            "player_id": "5682",
+            "player": "Gonçalo Guedes",
+            "shots": 17,
+            "sot": 6
+          },
+          {
+            "player_id": "12171",
+            "player": "Hector Fort",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "2417",
+            "player": "Igor Zubeldia",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14364",
+            "player": "Job Ochieng",
+            "shots": 9,
+            "sot": 2
+          },
+          {
+            "player_id": "12182",
+            "player": "Jon Aramburu",
+            "shots": 4,
+            "sot": 2
+          },
+          {
+            "player_id": "12353",
+            "player": "Jon Martín",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "12862",
+            "player": "Luka Sucic",
+            "shots": 12,
+            "sot": 5
+          },
+          {
+            "player_id": "13482",
+            "player": "Luken Beitia",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "11253",
+            "player": "Mamadou Sarr",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "2234",
+            "player": "Mikel Oyarzabal",
+            "shots": 18,
+            "sot": 7
+          },
+          {
+            "player_id": "13048",
+            "player": "Orri Óskarsson",
+            "shots": 18,
+            "sot": 5
+          },
+          {
+            "player_id": "6656",
+            "player": "Sergio Gómez",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "8001",
+            "player": "Takefusa Kubo",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "7350",
+            "player": "Yangel Herrera",
+            "shots": 6,
+            "sot": 2
+          }
+        ]
+      },
+      {
+        "league": "La_liga",
+        "team_id": "138",
+        "team": "Sevilla",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "13600",
+            "player": "Andrés Castrín",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "8694",
+            "player": "Chidera Ejuke",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "9444",
+            "player": "Felix Correia",
+            "shots": 6,
+            "sot": 3
+          },
+          {
+            "player_id": "11343",
+            "player": "Gabriel Suazo",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "8425",
+            "player": "Giorgi Kochorashvili",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "12305",
+            "player": "Isaac Romero",
+            "shots": 8,
+            "sot": 3
+          },
+          {
+            "player_id": "5179",
+            "player": "Jon Guridi",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "9218",
+            "player": "Juan Iglesias",
+            "shots": 6,
+            "sot": 4
+          },
+          {
+            "player_id": "10334",
+            "player": "Kike Salas",
+            "shots": 6,
+            "sot": 4
+          },
+          {
+            "player_id": "13057",
+            "player": "Lucas Stassin",
+            "shots": 8,
+            "sot": 4
+          },
+          {
+            "player_id": "8165",
+            "player": "Lucien Agoume",
+            "shots": 4,
+            "sot": 0
+          },
+          {
+            "player_id": "11266",
+            "player": "Manu Bueno",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "13823",
+            "player": "Miguel Sierra",
+            "shots": 9,
+            "sot": 2
+          },
+          {
+            "player_id": "14607",
+            "player": "Nico Guillén",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13615",
+            "player": "Oso",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "12742",
+            "player": "Peque",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "14683",
+            "player": "Robbie Ure",
+            "shots": 7,
+            "sot": 1
+          },
+          {
+            "player_id": "7810",
+            "player": "Ruben Vargas",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "6945",
+            "player": "Youssouf Fofana",
+            "shots": 8,
+            "sot": 3
+          }
+        ]
+      },
+      {
+        "league": "La_liga",
+        "team_id": "146",
+        "team": "Valencia",
+        "matches_counted": 9,
+        "players": [
+          {
+            "player_id": "14452",
+            "player": "Aaron Mayol",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "13763",
+            "player": "Aimar Blázquez",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "10949",
+            "player": "Arnau Martinez",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "8066",
+            "player": "Arnaut Danjuma Groeneveld",
+            "shots": 15,
+            "sot": 4
+          },
+          {
+            "player_id": "10107",
+            "player": "César Tárrega",
+            "shots": 6,
+            "sot": 1
+          },
+          {
+            "player_id": "12297",
+            "player": "David Otorbi",
+            "shots": 8,
+            "sot": 2
+          },
+          {
+            "player_id": "13761",
+            "player": "Filip Ugrinic",
+            "shots": 7,
+            "sot": 3
+          },
+          {
+            "player_id": "8267",
+            "player": "Guido Rodríguez",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "7546",
+            "player": "Harvey Elliott",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "6637",
+            "player": "Hugo Duro",
+            "shots": 10,
+            "sot": 0
+          },
+          {
+            "player_id": "10322",
+            "player": "Javier Guerra",
+            "shots": 17,
+            "sot": 3
+          },
+          {
+            "player_id": "9217",
+            "player": "Jesús Vázquez",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "2505",
+            "player": "José Gayá",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "14800",
+            "player": "Justin de Haas",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "7870",
+            "player": "Luis Rioja",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "5666",
+            "player": "Mouctar Diakhaby",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "1003",
+            "player": "Pablo Maffeo",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "2551",
+            "player": "Pepelu",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "5199",
+            "player": "Raba",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "14801",
+            "player": "Ryunosuke Sato",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "1450",
+            "player": "Umar Sadiq",
+            "shots": 3,
+            "sot": 3
+          }
+        ]
+      },
+      {
+        "league": "La_liga",
+        "team_id": "154",
+        "team": "Villarreal",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "12160",
+            "player": "Alberto Moleiro",
+            "shots": 16,
+            "sot": 7
+          },
+          {
+            "player_id": "14396",
+            "player": "Alexander Freeman",
+            "shots": 4,
+            "sot": 2
+          },
+          {
+            "player_id": "770",
+            "player": "Ayoze Pérez",
+            "shots": 17,
+            "sot": 5
+          },
+          {
+            "player_id": "14221",
+            "player": "Carlos Macià",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "11402",
+            "player": "Carlos Romero",
+            "shots": 4,
+            "sot": 0
+          },
+          {
+            "player_id": "8187",
+            "player": "Georges Mikautadze",
+            "shots": 15,
+            "sot": 9
+          },
+          {
+            "player_id": "2120",
+            "player": "Gerard Moreno",
+            "shots": 9,
+            "sot": 2
+          },
+          {
+            "player_id": "10121",
+            "player": "Ilias Akhomach",
+            "shots": 9,
+            "sot": 2
+          },
+          {
+            "player_id": "6306",
+            "player": "Juan Foyth",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "8200",
+            "player": "Logan Costa",
+            "shots": 4,
+            "sot": 0
+          },
+          {
+            "player_id": "14936",
+            "player": "Nathan Saliba",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "5656",
+            "player": "Nicolas Pepe",
+            "shots": 12,
+            "sot": 6
+          },
+          {
+            "player_id": "8696",
+            "player": "Pape Alassane Gueye",
+            "shots": 10,
+            "sot": 4
+          },
+          {
+            "player_id": "11383",
+            "player": "Renato Veiga",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "7070",
+            "player": "Santiago Comesaña",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "13003",
+            "player": "Santiago Mouriño",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "11744",
+            "player": "Sergi Cardona",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "12322",
+            "player": "Tajon Buchanan",
+            "shots": 13,
+            "sot": 4
+          },
+          {
+            "player_id": "13996",
+            "player": "Tani Oluwaseyi",
+            "shots": 5,
+            "sot": 2
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "167",
+        "team": "Angers",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "14860",
+            "player": "Amine El Ouazzani",
+            "shots": 13,
+            "sot": 4
+          },
+          {
+            "player_id": "14131",
+            "player": "Amine Sbaï",
+            "shots": 19,
+            "sot": 5
+          },
+          {
+            "player_id": "12344",
+            "player": "Anthony Bermont",
+            "shots": 6,
+            "sot": 0
+          },
+          {
+            "player_id": "14571",
+            "player": "Bané Diatta",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "10790",
+            "player": "Branco van den Boomen",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "5756",
+            "player": "Carlens Arcus",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "14132",
+            "player": "Djibirin Harouna",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "12851",
+            "player": "Emmanuel Biumla",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "10243",
+            "player": "Jacques Ekomie",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "9645",
+            "player": "Jim Allevinah",
             "shots": 16,
             "sot": 5
           },
           {
-            "player_id": "592",
-            "player": "Ross Barkley",
-            "shots": 7,
-            "sot": 2
-          },
-          {
-            "player_id": "1024",
-            "player": "Tyrone Mings",
-            "shots": 4,
-            "sot": 0
-          },
-          {
-            "player_id": "6080",
-            "player": "Victor Lindelöf",
-            "shots": 1,
-            "sot": 1
-          }
-        ]
-      },
-      {
-        "league": "EPL",
-        "team_id": "73",
-        "team": "Bournemouth",
-        "matches_counted": 4,
-        "players": [
-          {
-            "player_id": "825",
-            "player": "Adam Smith",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "8640",
-            "player": "Adrien Truffert",
-            "shots": 4,
-            "sot": 2
-          },
-          {
-            "player_id": "12149",
-            "player": "Alex Scott",
-            "shots": 5,
-            "sot": 1
-          },
-          {
-            "player_id": "8211",
-            "player": "Amine Adli",
+            "player_id": "6895",
+            "player": "Jordan Lefort",
             "shots": 1,
             "sot": 0
           },
           {
-            "player_id": "14859",
-            "player": "António Silva",
+            "player_id": "14861",
+            "player": "Joseph Kalulu",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "11294",
+            "player": "Lilian Raolisoa",
             "shots": 4,
             "sot": 1
           },
           {
-            "player_id": "11231",
-            "player": "Ben Doak",
-            "shots": 3,
+            "player_id": "10295",
+            "player": "Louis Mouton",
+            "shots": 1,
             "sot": 0
           },
           {
-            "player_id": "12963",
-            "player": "Evanilson",
-            "shots": 12,
+            "player_id": "9239",
+            "player": "Mamadou Simbakoli",
+            "shots": 9,
             "sot": 1
           },
           {
-            "player_id": "10747",
-            "player": "James Hill",
+            "player_id": "13159",
+            "player": "Marius Louãr",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "11016",
+            "player": "Ousmane Camara",
             "shots": 2,
             "sot": 0
           },
           {
-            "player_id": "6963",
-            "player": "Justin Kluivert",
+            "player_id": "13604",
+            "player": "Prosper Peter",
             "shots": 12,
             "sot": 5
           },
           {
-            "player_id": "1789",
-            "player": "Lewis Cook",
+            "player_id": "10517",
+            "player": "Yassin Belkhdim",
+            "shots": 2,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "275",
+        "team": "Auxerre",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "13076",
+            "player": "Aristide Zossou",
             "shots": 1,
             "sot": 0
           },
           {
-            "player_id": "10741",
-            "player": "Marcus Tavernier",
-            "shots": 14,
-            "sot": 9
+            "player_id": "14785",
+            "player": "Arthur Piedfort",
+            "shots": 2,
+            "sot": 1
           },
           {
-            "player_id": "14395",
-            "player": "Rayan",
-            "shots": 18,
+            "player_id": "934",
+            "player": "Axel Tuanzebe",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "9912",
+            "player": "Cameron Archer",
+            "shots": 14,
+            "sot": 7
+          },
+          {
+            "player_id": "14784",
+            "player": "Christ Makosso",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "12824",
+            "player": "Clément Akpa",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "13888",
+            "player": "Danny Namaso",
+            "shots": 17,
+            "sot": 7
+          },
+          {
+            "player_id": "13985",
+            "player": "Elikya Legros",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "11789",
+            "player": "Josué Casimir",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "10818",
+            "player": "Kévin Danois",
+            "shots": 7,
+            "sot": 2
+          },
+          {
+            "player_id": "14628",
+            "player": "Lamfia Dioubaté",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "13793",
+            "player": "Lamine Sy",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "9274",
+            "player": "Naouirou Ahamada",
+            "shots": 7,
+            "sot": 3
+          },
+          {
+            "player_id": "10284",
+            "player": "Pierre Ekwah",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "14786",
+            "player": "Rayan Mandengue",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "11065",
+            "player": "Remy Labeau Lascary",
+            "shots": 9,
             "sot": 6
           },
           {
-            "player_id": "10744",
-            "player": "Ryan Christie",
+            "player_id": "6420",
+            "player": "Romain Faivre",
+            "shots": 14,
+            "sot": 8
+          },
+          {
+            "player_id": "8703",
+            "player": "Sinaly Diomande",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "12825",
+            "player": "Theo Bair",
+            "shots": 1,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "241",
+        "team": "Brest",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "9826",
+            "player": "Axel Camblan",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "9659",
+            "player": "Bradley Locko",
             "shots": 3,
             "sot": 0
           },
           {
-            "player_id": "7352",
-            "player": "Tyler Adams",
+            "player_id": "13311",
+            "player": "Djylian N&#039;Guessan",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "3701",
+            "player": "Gautier Lloris",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "11406",
+            "player": "Giovani Versini",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "5742",
+            "player": "Hugo Magnetti",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "12962",
+            "player": "Ibrahim Kanté",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "7739",
+            "player": "Joris Chotard",
+            "shots": 8,
+            "sot": 2
+          },
+          {
+            "player_id": "12170",
+            "player": "Joseph Nonge",
             "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "10100",
+            "player": "Kamory Doumbia",
+            "shots": 12,
+            "sot": 5
+          },
+          {
+            "player_id": "5975",
+            "player": "Kenny Lala",
+            "shots": 8,
+            "sot": 3
+          },
+          {
+            "player_id": "3743",
+            "player": "Lucas Tousart",
+            "shots": 6,
+            "sot": 4
+          },
+          {
+            "player_id": "12258",
+            "player": "Luc Zogbe",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "6905",
+            "player": "Ludovic Ajorque",
+            "shots": 15,
+            "sot": 6
+          },
+          {
+            "player_id": "7747",
+            "player": "Mama Baldé",
+            "shots": 10,
+            "sot": 3
+          },
+          {
+            "player_id": "14823",
+            "player": "Mamady Diambou",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "12330",
+            "player": "Noah Edjouma",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "14052",
+            "player": "Pathé Mboup",
+            "shots": 18,
+            "sot": 9
+          },
+          {
+            "player_id": "13283",
+            "player": "Raphaël Le Guen",
+            "shots": 8,
+            "sot": 0
+          },
+          {
+            "player_id": "3721",
+            "player": "Romain Del Castillo",
+            "shots": 1,
             "sot": 1
           }
         ]
       },
       {
-        "league": "EPL",
-        "team_id": "220",
-        "team": "Brighton",
-        "matches_counted": 4,
+        "league": "Ligue_1",
+        "team_id": "282",
+        "team": "Le Havre",
+        "matches_counted": 7,
         "players": [
           {
-            "player_id": "14118",
-            "player": "Charalampos Kostoulas",
-            "shots": 9,
-            "sot": 2
-          },
-          {
-            "player_id": "13078",
-            "player": "Chema Andres",
+            "player_id": "12061",
+            "player": "Ahmed Touba",
             "shots": 1,
             "sot": 0
           },
           {
-            "player_id": "14854",
-            "player": "Costinha",
+            "player_id": "11752",
+            "player": "Amir Richardson",
+            "shots": 11,
+            "sot": 3
+          },
+          {
+            "player_id": "13742",
+            "player": "Ayumu Seko",
+            "shots": 5,
+            "sot": 0
+          },
+          {
+            "player_id": "14868",
+            "player": "Djibril Ouziad",
+            "shots": 7,
+            "sot": 0
+          },
+          {
+            "player_id": "14083",
+            "player": "Enzo Koffi",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "8684",
+            "player": "Fodé Doucouré",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "5587",
+            "player": "Josh Maja",
+            "shots": 12,
+            "sot": 4
+          },
+          {
+            "player_id": "9787",
+            "player": "Kaito Mizuta",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "15076",
+            "player": "Lamine N&#039;Diaye",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "8287",
+            "player": "Mbwana Samatta",
+            "shots": 31,
+            "sot": 12
+          },
+          {
+            "player_id": "11790",
+            "player": "Rassoul Ndiaye",
+            "shots": 10,
+            "sot": 2
+          },
+          {
+            "player_id": "13506",
+            "player": "Rayan Fofana",
+            "shots": 9,
+            "sot": 4
+          },
+          {
+            "player_id": "12446",
+            "player": "Simon Ebonog",
+            "shots": 7,
+            "sot": 3
+          },
+          {
+            "player_id": "14867",
+            "player": "Sota Nakamura",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "8701",
+            "player": "Timothee Pembele",
+            "shots": 2,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "160",
+        "team": "Lille",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "10810",
+            "player": "Alexsandro Ribeiro",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "15030",
+            "player": "Ayase Ueda",
+            "shots": 9,
+            "sot": 7
+          },
+          {
+            "player_id": "14862",
+            "player": "Basar Önal",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "3223",
+            "player": "Benjamin André",
             "shots": 2,
             "sot": 1
           },
           {
-            "player_id": "13364",
-            "player": "Diego Gómez",
+            "player_id": "14048",
+            "player": "Calvin Verdonk",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "8920",
+            "player": "Dilane Bakwa",
+            "shots": 6,
+            "sot": 1
+          },
+          {
+            "player_id": "12066",
+            "player": "Ethan Mbappé",
+            "shots": 9,
+            "sot": 6
+          },
+          {
+            "player_id": "3285",
+            "player": "Gaetan Perrin",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "11757",
+            "player": "Hákon Haraldsson",
+            "shots": 6,
+            "sot": 3
+          },
+          {
+            "player_id": "15031",
+            "player": "Maurits Kjærgaard",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "13784",
+            "player": "Maxima Goffi",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "914",
+            "player": "Nabil Bentaleb",
+            "shots": 8,
+            "sot": 3
+          },
+          {
+            "player_id": "13782",
+            "player": "Nathan Ngoy",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "12800",
+            "player": "Ngal&#039;ayel Mukau",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "7981",
+            "player": "Nianzou Kouassi",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "502",
+            "player": "Olivier Giroud",
+            "shots": 5,
+            "sot": 3
+          },
+          {
+            "player_id": "12801",
+            "player": "Osame Sahraoui",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "6500",
+            "player": "Romain Perraud",
+            "shots": 5,
+            "sot": 0
+          },
+          {
+            "player_id": "11756",
+            "player": "Tiago Santos",
+            "shots": 9,
+            "sot": 6
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "179",
+        "team": "Lorient",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "12049",
+            "player": "Aiyegun Tosin",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13794",
+            "player": "Arsène Kouassi",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "12328",
+            "player": "Arthur Avom",
+            "shots": 5,
+            "sot": 0
+          },
+          {
+            "player_id": "11769",
+            "player": "Dembo Sylla",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "13752",
+            "player": "Gabin Bernardeau",
+            "shots": 9,
+            "sot": 2
+          },
+          {
+            "player_id": "10125",
+            "player": "Ibrahima Baldé",
+            "shots": 7,
+            "sot": 1
+          },
+          {
+            "player_id": "14995",
+            "player": "Isak Jensen",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "3536",
+            "player": "Jean-Victor Makengo",
+            "shots": 10,
+            "sot": 4
+          },
+          {
+            "player_id": "14373",
+            "player": "Mamadou Koné",
+            "shots": 12,
+            "sot": 6
+          },
+          {
+            "player_id": "9873",
+            "player": "Montassar Talbi",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "13975",
+            "player": "Noah Cadiou",
+            "shots": 9,
+            "sot": 1
+          },
+          {
+            "player_id": "11355",
+            "player": "Noah Mbamba-Muanda",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "12381",
+            "player": "Panos Katseris",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "14813",
+            "player": "Souleymane Faye",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "10854",
+            "player": "Souleymane Isaak Touré",
+            "shots": 4,
+            "sot": 0
+          },
+          {
+            "player_id": "9929",
+            "player": "Théo Le Bris",
+            "shots": 4,
+            "sot": 1
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "164",
+        "team": "Marseille",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "6401",
+            "player": "Amine Gouiri",
+            "shots": 17,
+            "sot": 9
+          },
+          {
+            "player_id": "5717",
+            "player": "Amine Harit",
+            "shots": 7,
+            "sot": 4
+          },
+          {
+            "player_id": "5598",
+            "player": "Angel Gomes",
+            "shots": 8,
+            "sot": 2
+          },
+          {
+            "player_id": "10174",
+            "player": "CJ Egan-Riley",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "12769",
+            "player": "Derek Cornelius",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "1245",
+            "player": "Emerson",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "12425",
+            "player": "Faris Moumbagna",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "10923",
+            "player": "Himad Abdelli",
+            "shots": 8,
+            "sot": 3
+          },
+          {
+            "player_id": "14010",
+            "player": "Igor Paixão",
+            "shots": 15,
+            "sot": 6
+          },
+          {
+            "player_id": "12587",
+            "player": "Keyliane Abdallah",
+            "shots": 7,
+            "sot": 2
+          },
+          {
+            "player_id": "6935",
+            "player": "Naif Aguerd",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "3621",
+            "player": "Neal Maupay",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14577",
+            "player": "Nouhoum Kamissoko",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "343",
+            "player": "Pierre-Emile Højbjerg",
+            "shots": 9,
+            "sot": 2
+          },
+          {
+            "player_id": "14159",
+            "player": "Tadjidine Mmadi",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "6601",
+            "player": "Timothy Weah",
+            "shots": 6,
+            "sot": 3
+          },
+          {
+            "player_id": "14499",
+            "player": "Tochukwu Nnadi",
+            "shots": 1,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "171",
+        "team": "Monaco",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "2897",
+            "player": "Aleksandr Golovin",
+            "shots": 11,
+            "sot": 5
+          },
+          {
+            "player_id": "14871",
+            "player": "Anis Soubeir",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "7967",
+            "player": "Anssumane Fati",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "6147",
+            "player": "Denis Zakaria",
+            "shots": 7,
+            "sot": 4
+          },
+          {
+            "player_id": "11407",
+            "player": "Edan Diop",
+            "shots": 4,
+            "sot": 2
+          },
+          {
+            "player_id": "643",
+            "player": "Eric Dier",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "14869",
+            "player": "Flávio Nazinho",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "9690",
+            "player": "Folarin Balogun",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "12950",
+            "player": "Jordan Teze",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "11799",
+            "player": "Lamine Camara",
+            "shots": 7,
+            "sot": 1
+          },
+          {
+            "player_id": "14872",
+            "player": "Mathys Detourbet",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "9490",
+            "player": "Matthis Abline",
+            "shots": 12,
+            "sot": 4
+          },
+          {
+            "player_id": "12255",
+            "player": "Paris Brunner",
+            "shots": 18,
+            "sot": 9
+          },
+          {
+            "player_id": "11806",
+            "player": "Sadibou Sané",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "12426",
+            "player": "Stanis Idumbo Muzambo",
+            "shots": 10,
+            "sot": 2
+          },
+          {
+            "player_id": "10271",
+            "player": "Vanderson",
+            "shots": 6,
+            "sot": 2
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "170",
+        "team": "Nice",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "9652",
+            "player": "Alidu Seidu",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "9514",
+            "player": "Antoine Mendy",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "3059",
+            "player": "Axel Witsel",
+            "shots": 7,
+            "sot": 2
+          },
+          {
+            "player_id": "13753",
+            "player": "Djibril Coulibaly",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "5727",
+            "player": "Gauthier Hein",
+            "shots": 6,
+            "sot": 1
+          },
+          {
+            "player_id": "13754",
+            "player": "Hamza Koutoune",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "8050",
+            "player": "Hichem Boudaoui",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "13751",
+            "player": "Isak Jansson",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "8697",
+            "player": "Jonathan Clauss",
+            "shots": 17,
+            "sot": 5
+          },
+          {
+            "player_id": "8190",
+            "player": "Melvin Bard",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13042",
+            "player": "Mohamed Abdelmonem",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "8685",
+            "player": "Mohamed Ali-Cho",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13062",
+            "player": "Mohammed Amoura",
+            "shots": 12,
+            "sot": 3
+          },
+          {
+            "player_id": "7612",
+            "player": "Nathan N&#039;Goumou Minpol",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "8109",
+            "player": "Niels Nkounkou",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "9182",
+            "player": "Sepe Elye Wahi",
+            "shots": 12,
+            "sot": 6
+          },
+          {
+            "player_id": "6846",
+            "player": "Sofiane Diop",
+            "shots": 4,
+            "sot": 3
+          },
+          {
+            "player_id": "14811",
+            "player": "Xavier Mandza",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "11339",
+            "player": "Youssouf Ndayishimiye",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14242",
+            "player": "Zoumana Diallo",
+            "shots": 1,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "290",
+        "team": "Paris FC",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "13805",
+            "player": "Adama Camara",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "3239",
+            "player": "Hamari Traore",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "9656",
+            "player": "Ilan Kebbal",
+            "shots": 17,
+            "sot": 6
+          },
+          {
+            "player_id": "10815",
+            "player": "Lassine Sinayoko",
+            "shots": 26,
+            "sot": 12
+          },
+          {
+            "player_id": "10620",
+            "player": "Luca Koleosho",
+            "shots": 16,
+            "sot": 4
+          },
+          {
+            "player_id": "3772",
+            "player": "Maxime Lopez",
+            "shots": 6,
+            "sot": 3
+          },
+          {
+            "player_id": "7169",
+            "player": "Moses Simon",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "14839",
+            "player": "Omar Sissoko",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13871",
+            "player": "Otávio",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "10347",
+            "player": "Pablo Pagis",
+            "shots": 15,
+            "sot": 2
+          },
+          {
+            "player_id": "5619",
+            "player": "Pierre Lees-Melou",
+            "shots": 7,
+            "sot": 0
+          },
+          {
+            "player_id": "13577",
+            "player": "Rudy Matondo",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "13800",
+            "player": "Samir Chergui",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "5696",
+            "player": "Vincent Marchetti",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "13385",
+            "player": "Zabi Gueu",
+            "shots": 2,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "225",
+        "team": "Strasbourg",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "9833",
+            "player": "Andrew Omobamidele",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14023",
+            "player": "Conrad Harder",
+            "shots": 6,
+            "sot": 3
+          },
+          {
+            "player_id": "14753",
+            "player": "Diogo Sousa",
+            "shots": 9,
+            "sot": 4
+          },
+          {
+            "player_id": "13094",
+            "player": "Dário Essugo",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "13527",
+            "player": "Genesis Antwi",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14359",
+            "player": "Gessime Yassine",
+            "shots": 9,
+            "sot": 5
+          },
+          {
+            "player_id": "8191",
+            "player": "Giovanni Reyna",
+            "shots": 7,
+            "sot": 4
+          },
+          {
+            "player_id": "10868",
+            "player": "Guela Doué",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "10390",
+            "player": "Ismaël Doukouré",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14755",
+            "player": "Jacobo Ortega",
+            "shots": 7,
+            "sot": 4
+          },
+          {
+            "player_id": "14756",
+            "player": "Jeyland Mitchell",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "11164",
+            "player": "Martial Godo",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13615",
+            "player": "Oso",
+            "shots": 5,
+            "sot": 0
+          },
+          {
+            "player_id": "14358",
+            "player": "Pape Diop",
+            "shots": 8,
+            "sot": 1
+          },
+          {
+            "player_id": "12284",
+            "player": "Samir El Mourabet",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "11618",
+            "player": "Samuel Amo-Ameyaw",
+            "shots": 8,
+            "sot": 5
+          },
+          {
+            "player_id": "12970",
+            "player": "Sebastian Nanasi",
+            "shots": 6,
+            "sot": 3
+          },
+          {
+            "player_id": "14605",
+            "player": "Yaya Diémé",
+            "shots": 2,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Ligue_1",
+        "team_id": "174",
+        "team": "Toulouse",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "13757",
+            "player": "Alexis Vossah",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "12045",
+            "player": "Aron Dønnum",
+            "shots": 2,
+            "sot": 2
+          },
+          {
+            "player_id": "12855",
+            "player": "Casper Tengstedt",
+            "shots": 22,
+            "sot": 8
+          },
+          {
+            "player_id": "14841",
+            "player": "Christ Tapé",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "11777",
+            "player": "Cristian Cásseres Jr.",
+            "shots": 7,
+            "sot": 1
+          },
+          {
+            "player_id": "13608",
+            "player": "Ilyas Azizi",
+            "shots": 9,
+            "sot": 1
+          },
+          {
+            "player_id": "14840",
+            "player": "Ismaïl Diallo",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14435",
+            "player": "Jacen Russell-Rowe",
+            "shots": 13,
+            "sot": 6
+          },
+          {
+            "player_id": "13918",
+            "player": "Julián Vignolo",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "5352",
+            "player": "Niklas Schmidt",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "15029",
+            "player": "Niko Sigur",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "12598",
+            "player": "Rafik Messali",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "10788",
+            "player": "Rasmus Nicolaisen",
+            "shots": 4,
+            "sot": 0
+          },
+          {
+            "player_id": "13756",
+            "player": "Santiago Hidalgo",
+            "shots": 9,
+            "sot": 5
+          },
+          {
+            "player_id": "14843",
+            "player": "Sion Oppong",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "14842",
+            "player": "Thomas Jørgensen",
+            "shots": 15,
+            "sot": 6
+          },
+          {
+            "player_id": "6874",
+            "player": "Yann Gboho",
+            "shots": 2,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Serie_A",
+        "team_id": "107",
+        "team": "Atalanta",
+        "matches_counted": 6,
+        "players": [
+          {
+            "player_id": "10877",
+            "player": "Charles De Ketelaere",
+            "shots": 8,
+            "sot": 1
+          },
+          {
+            "player_id": "1178",
+            "player": "Davide Zappacosta",
+            "shots": 5,
+            "sot": 0
+          },
+          {
+            "player_id": "10404",
+            "player": "Éderson",
+            "shots": 10,
+            "sot": 6
+          },
+          {
+            "player_id": "7912",
+            "player": "Eljif Elmas",
+            "shots": 4,
+            "sot": 3
+          },
+          {
+            "player_id": "1489",
+            "player": "Franck Kessié",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "7500",
+            "player": "Giacomo Raspadori",
+            "shots": 8,
+            "sot": 1
+          },
+          {
+            "player_id": "7507",
+            "player": "Gianluca Gaetano",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "6253",
+            "player": "Gianluca Scamacca",
+            "shots": 6,
+            "sot": 4
+          },
+          {
+            "player_id": "9107",
+            "player": "Giorgio Scalvini",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "10172",
+            "player": "Jonathan Rowe",
+            "shots": 8,
+            "sot": 2
+          },
+          {
+            "player_id": "8341",
+            "player": "Lazar Samardzic",
+            "shots": 7,
+            "sot": 1
+          },
+          {
+            "player_id": "11520",
+            "player": "Lorenzo Bernasconi",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "8871",
+            "player": "Marco Carnesecchi",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "9036",
+            "player": "Nicola Zalewski",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "12008",
+            "player": "Nikola Krstovic",
+            "shots": 17,
+            "sot": 9
+          },
+          {
+            "player_id": "9714",
+            "player": "Odilon Kossounou",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "6412",
+            "player": "Raoul Bellanova",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "342",
+            "player": "Sead Kolasinac",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "12040",
+            "player": "Thomas Thiesson Kristensen",
+            "shots": 2,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Serie_A",
+        "team_id": "116",
+        "team": "Cagliari",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "10073",
+            "player": "Adam Obert",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "1634",
+            "player": "Alessandro Deiola",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "13342",
+            "player": "Alessandro Romano",
+            "shots": 9,
+            "sot": 5
+          },
+          {
+            "player_id": "15061",
+            "player": "Alessandro Sugamele",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "12997",
+            "player": "Alieu Fadera",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "8163",
+            "player": "Daniel Maldini",
+            "shots": 10,
+            "sot": 5
+          },
+          {
+            "player_id": "11883",
+            "player": "Gennaro Borrelli",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "971",
+            "player": "Harry Winks",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "10303",
+            "player": "Jacopo Fazzini",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "14065",
+            "player": "Juan Rodríguez",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "8768",
+            "player": "Kevin Omoruyi",
+            "shots": 2,
+            "sot": 2
+          },
+          {
+            "player_id": "9018",
+            "player": "M&#039;Bala Nzola",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "12868",
+            "player": "Mattia Felici",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "6706",
+            "player": "Ndary Adopo",
+            "shots": 7,
+            "sot": 4
+          },
+          {
+            "player_id": "14445",
+            "player": "Paul Mendy",
+            "shots": 17,
+            "sot": 6
+          },
+          {
+            "player_id": "14810",
+            "player": "Raphael Kofler",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14264",
+            "player": "Yael Trepy",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "6521",
+            "player": "Yerry Mina",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "12761",
+            "player": "Yukinari Sugawara",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14019",
+            "player": "Zé Pedro",
+            "shots": 4,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Serie_A",
+        "team_id": "286",
+        "team": "Como",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "12081",
+            "player": "Assane Diao",
+            "shots": 10,
+            "sot": 3
+          },
+          {
+            "player_id": "12436",
+            "player": "Jacobo Ramón",
+            "shots": 8,
+            "sot": 2
+          },
+          {
+            "player_id": "13978",
+            "player": "Jayden Addai",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "13059",
+            "player": "Jesús Rodriguez",
+            "shots": 11,
+            "sot": 2
+          },
+          {
+            "player_id": "14798",
+            "player": "Kaiki",
+            "shots": 7,
+            "sot": 2
+          },
+          {
+            "player_id": "12822",
+            "player": "Álex Valle",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "8182",
+            "player": "Lucas Da Cunha",
+            "shots": 12,
+            "sot": 1
+          },
+          {
+            "player_id": "8725",
+            "player": "Luis Milla",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "4291",
+            "player": "Marc-Oliver Kempf",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "13934",
+            "player": "Martin Baturina",
+            "shots": 14,
+            "sot": 4
+          },
+          {
+            "player_id": "13151",
+            "player": "Mattia Liberali",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "7328",
+            "player": "Maxence Caqueret",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "1304",
+            "player": "Moise Kean",
+            "shots": 4,
+            "sot": 3
+          },
+          {
+            "player_id": "11378",
+            "player": "Máximo Perrone",
+            "shots": 6,
+            "sot": 0
+          },
+          {
+            "player_id": "11541",
+            "player": "Nico Paz",
+            "shots": 35,
+            "sot": 11
+          },
+          {
+            "player_id": "7530",
+            "player": "Samuele Ricci",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "12030",
+            "player": "Tasos Douvikas",
+            "shots": 23,
+            "sot": 13
+          },
+          {
+            "player_id": "6615",
+            "player": "Trevoh Chalobah",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "10946",
+            "player": "Yan Couto",
+            "shots": 6,
+            "sot": 3
+          }
+        ]
+      },
+      {
+        "league": "Serie_A",
+        "team_id": "110",
+        "team": "Fiorentina",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "10366",
+            "player": "Albert Gudmundsson",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "12168",
+            "player": "Alejandro Jiménez",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "12365",
+            "player": "Alieu Njie",
+            "shots": 11,
+            "sot": 3
+          },
+          {
+            "player_id": "11800",
+            "player": "Arthur Atta",
+            "shots": 11,
+            "sot": 3
+          },
+          {
+            "player_id": "9983",
+            "player": "Beto",
+            "shots": 6,
+            "sot": 1
+          },
+          {
+            "player_id": "11768",
+            "player": "Cher Ndour",
+            "shots": 9,
+            "sot": 3
+          },
+          {
+            "player_id": "14919",
+            "player": "Christ Inao Oulaï",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "10935",
+            "player": "Dodô",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13847",
+            "player": "Franco Mastantuono",
+            "shots": 27,
+            "sot": 9
+          },
+          {
+            "player_id": "6696",
+            "player": "Luca Ranieri",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "7284",
+            "player": "Marco Brescianini",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "8303",
+            "player": "Marin Pongracic",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "13446",
+            "player": "Mateo Pellegrino",
+            "shots": 8,
+            "sot": 3
+          },
+          {
+            "player_id": "1304",
+            "player": "Moise Kean",
+            "shots": 2,
+            "sot": 2
+          },
+          {
+            "player_id": "7379",
+            "player": "Nicolo Fagioli",
+            "shots": 10,
+            "sot": 4
+          },
+          {
+            "player_id": "15038",
+            "player": "Pote",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "9105",
+            "player": "Radu Dragusin",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "3821",
+            "player": "Rolando Mandragora",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "13543",
+            "player": "Valde",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "14920",
+            "player": "Viery",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "11155",
+            "player": "Wilfried Gnonto",
+            "shots": 4,
+            "sot": 1
+          }
+        ]
+      },
+      {
+        "league": "Serie_A",
+        "team_id": "101",
+        "team": "Genoa",
+        "matches_counted": 8,
+        "players": [
+          {
+            "player_id": "12958",
+            "player": "Alessandro Marcandalli",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14426",
+            "player": "Alex Amorim",
+            "shots": 2,
+            "sot": 2
+          },
+          {
+            "player_id": "13136",
+            "player": "Brooke Norton-Cuffy",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14848",
+            "player": "David Puczka",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "2624",
+            "player": "Djibril Sow",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14846",
+            "player": "Ethan Meichtry",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "6986",
+            "player": "Hamed Junior Traore",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "9985",
+            "player": "Johan Vásquez",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "8838",
+            "player": "Junior Messias",
+            "shots": 15,
+            "sot": 4
+          },
+          {
+            "player_id": "7785",
+            "player": "Kingsley Ehizibue",
+            "shots": 4,
+            "sot": 0
+          },
+          {
+            "player_id": "10237",
+            "player": "Leo Østigard",
+            "shots": 5,
+            "sot": 3
+          },
+          {
+            "player_id": "8478",
+            "player": "Lorenzo Colombo",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "11093",
+            "player": "Mario Mitaj",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "10957",
+            "player": "Mikael Ellertsson",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "9762",
+            "player": "Milutin Osmajic",
+            "shots": 12,
+            "sot": 4
+          },
+          {
+            "player_id": "10365",
+            "player": "Morten Frendrup",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "1252",
+            "player": "Stephan El Shaarawy",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "9951",
+            "player": "Tommaso Baldanzi",
+            "shots": 10,
+            "sot": 1
+          },
+          {
+            "player_id": "11380",
+            "player": "Vitinha",
+            "shots": 8,
+            "sot": 3
+          }
+        ]
+      },
+      {
+        "league": "Serie_A",
+        "team_id": "96",
+        "team": "Lazio",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "10366",
+            "player": "Albert Gudmundsson",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "2521",
+            "player": "Alfonso",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "4895",
+            "player": "Andrea Pinamonti",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "10725",
+            "player": "Danilho Doekhi",
+            "shots": 3,
+            "sot": 0
+          },
+          {
+            "player_id": "4981",
+            "player": "Davide Frattesi",
+            "shots": 12,
+            "sot": 4
+          },
+          {
+            "player_id": "10724",
+            "player": "Diogo Leite",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "12872",
+            "player": "Fisayo Dele-Bashiru",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "11951",
+            "player": "Gustav Isaksen",
+            "shots": 13,
+            "sot": 2
+          },
+          {
+            "player_id": "14341",
+            "player": "Kenneth Taylor",
+            "shots": 10,
+            "sot": 5
+          },
+          {
+            "player_id": "6180",
+            "player": "Manuel Lazzari",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "9071",
+            "player": "Matteo Cancellieri",
+            "shots": 8,
+            "sot": 2
+          },
+          {
+            "player_id": "1958",
+            "player": "Mattia Zaccagni",
+            "shots": 23,
+            "sot": 8
+          },
+          {
+            "player_id": "7411",
+            "player": "Nicolo Rovella",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "9691",
+            "player": "Nuno Tavares",
+            "shots": 10,
+            "sot": 3
+          },
+          {
+            "player_id": "13447",
+            "player": "Oliver Provstgaard",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "11049",
+            "player": "Reda Belahyane",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "10075",
+            "player": "Romano Floriani",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "12378",
+            "player": "Tijjani Noslin",
+            "shots": 10,
+            "sot": 4
+          }
+        ]
+      },
+      {
+        "league": "Serie_A",
+        "team_id": "243",
+        "team": "Lecce",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "11246",
+            "player": "Amar Ahmed Fatah",
+            "shots": 7,
+            "sot": 3
+          },
+          {
+            "player_id": "8009",
+            "player": "Antonino Gallo",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "8828",
+            "player": "Ivan Ilic",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13875",
+            "player": "Jamil Siebert",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "15062",
+            "player": "Joël Monteiro",
+            "shots": 5,
+            "sot": 3
+          },
+          {
+            "player_id": "12885",
+            "player": "Kialonda Gaspar",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "13451",
+            "player": "Konan N’Dri",
             "shots": 13,
             "sot": 5
           },
           {
-            "player_id": "13066",
-            "player": "Ferdi Kadioglu",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "6937",
-            "player": "Georginio Rutter",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "13792",
-            "player": "Ibrahim Osman",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "11269",
-            "player": "Jack Hinshelwood",
-            "shots": 3,
-            "sot": 2
-          },
-          {
-            "player_id": "11344",
-            "player": "Jaouen Hadjam",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "6048",
-            "player": "Lewis Dunk",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "13725",
-            "player": "Luka Vuskovic",
+            "player_id": "3334",
+            "player": "Lassana Coulibaly",
             "shots": 8,
-            "sot": 1
-          },
-          {
-            "player_id": "14856",
-            "player": "Malick Yalcouyé",
-            "shots": 4,
-            "sot": 2
-          },
-          {
-            "player_id": "12758",
-            "player": "Mats Wieffer",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "13711",
-            "player": "Maxim De Cuyper",
-            "shots": 6,
-            "sot": 2
-          },
-          {
-            "player_id": "3645",
-            "player": "Olivier Boscagli",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "239",
-            "player": "Pascal Groß",
-            "shots": 8,
-            "sot": 1
-          },
-          {
-            "player_id": "8717",
-            "player": "Pascal Struijk",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "14857",
-            "player": "Promise David",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "11385",
-            "player": "Yasin Ayari",
-            "shots": 10,
-            "sot": 3
-          }
-        ]
-      },
-      {
-        "league": "EPL",
-        "team_id": "fd-everton",
-        "team": "Everton",
-        "matches_counted": 0,
-        "players": []
-      },
-      {
-        "league": "EPL",
-        "team_id": "228",
-        "team": "Fulham",
-        "matches_counted": 5,
-        "players": [
-          {
-            "player_id": "500",
-            "player": "Alex Iwobi",
-            "shots": 8,
-            "sot": 2
-          },
-          {
-            "player_id": "8940",
-            "player": "Antonee Robinson",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "11728",
-            "player": "Calvin Bassey",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "14352",
-            "player": "César Palacios",
-            "shots": 6,
-            "sot": 2
-          },
-          {
-            "player_id": "13837",
-            "player": "David Affengruber",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "7230",
-            "player": "Emile Smith-Rowe",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "12035",
-            "player": "Gonzalo García",
-            "shots": 14,
-            "sot": 1
-          },
-          {
-            "player_id": "11911",
-            "player": "Hugo Larsson",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "12410",
-            "player": "Joshua King",
-            "shots": 11,
             "sot": 4
           },
           {
-            "player_id": "14030",
-            "player": "Kevin",
+            "player_id": "10908",
+            "player": "Medon Berisha",
             "shots": 1,
             "sot": 1
           },
           {
-            "player_id": "11903",
-            "player": "Oscar Bobb",
-            "shots": 10,
-            "sot": 3
-          },
-          {
-            "player_id": "10717",
-            "player": "Rodrigo Muniz",
-            "shots": 3,
+            "player_id": "11946",
+            "player": "Mohamed Kaba",
+            "shots": 1,
             "sot": 1
           },
           {
-            "player_id": "6837",
-            "player": "Ryan Sessegnon",
-            "shots": 5,
+            "player_id": "13969",
+            "player": "Nikola Stulic",
+            "shots": 6,
+            "sot": 2
+          },
+          {
+            "player_id": "13878",
+            "player": "Olaf Gorter",
+            "shots": 1,
             "sot": 1
           },
           {
-            "player_id": "8285",
-            "player": "Sander Berge",
-            "shots": 3,
-            "sot": 1
-          },
-          {
-            "player_id": "11594",
-            "player": "Shea Charles",
-            "shots": 5,
-            "sot": 1
-          },
-          {
-            "player_id": "6157",
-            "player": "Timothy Castagne",
+            "player_id": "14339",
+            "player": "Omri Gandelman",
             "shots": 4,
             "sot": 1
           },
           {
-            "player_id": "6835",
-            "player": "Tom Cairney",
-            "shots": 1,
+            "player_id": "14347",
+            "player": "Oumar Ngom",
+            "shots": 5,
+            "sot": 1
+          },
+          {
+            "player_id": "14886",
+            "player": "Paco Esteban",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "12362",
+            "player": "Santiago Pierotti",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "13396",
+            "player": "Tiago Gabriel",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "6332",
+            "player": "Willem Geubbels",
+            "shots": 9,
+            "sot": 4
+          },
+          {
+            "player_id": "9893",
+            "player": "Youssef Maleh",
+            "shots": 6,
             "sot": 1
           }
         ]
       },
       {
-        "league": "EPL",
-        "team_id": "245",
-        "team": "Leeds",
+        "league": "Serie_A",
+        "team_id": "105",
+        "team": "Napoli",
         "matches_counted": 6,
         "players": [
           {
-            "player_id": "9910",
-            "player": "Anton Stach",
-            "shots": 7,
+            "player_id": "14427",
+            "player": "Alisson Santos",
+            "shots": 11,
             "sot": 2
           },
           {
-            "player_id": "13834",
-            "player": "Ao Tanaka",
-            "shots": 6,
-            "sot": 1
-          },
-          {
-            "player_id": "10751",
-            "player": "Brenden Aaronson",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "5595",
-            "player": "Daniel James",
-            "shots": 6,
+            "player_id": "7924",
+            "player": "Amir Rrahmani",
+            "shots": 8,
             "sot": 0
           },
           {
-            "player_id": "5555",
-            "player": "Dominic Calvert-Lewin",
+            "player_id": "10241",
+            "player": "Antonio Vergara",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "7240",
+            "player": "Benoit Badiashile Mukinayi",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "7988",
+            "player": "Billy Gilmour",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "11138",
+            "player": "Costantino Favasuli",
+            "shots": 3,
+            "sot": 3
+          },
+          {
+            "player_id": "12993",
+            "player": "David Neres",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "6434",
+            "player": "Franck Zambo",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "13961",
+            "player": "Giovane",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "6978",
+            "player": "Giovanni Di Lorenzo",
+            "shots": 5,
+            "sot": 2
+          },
+          {
+            "player_id": "447",
+            "player": "Kevin De Bruyne",
+            "shots": 10,
+            "sot": 4
+          },
+          {
+            "player_id": "1500",
+            "player": "Leonardo Spinazzola",
+            "shots": 4,
+            "sot": 1
+          },
+          {
+            "player_id": "11936",
+            "player": "Lorenzo Lucca",
+            "shots": 3,
+            "sot": 1
+          },
+          {
+            "player_id": "6368",
+            "player": "Mathías Olivera",
+            "shots": 6,
+            "sot": 1
+          },
+          {
+            "player_id": "1473",
+            "player": "Matteo Politano",
+            "shots": 3,
+            "sot": 2
+          },
+          {
+            "player_id": "13881",
+            "player": "Noa Lang",
+            "shots": 9,
+            "sot": 3
+          },
+          {
+            "player_id": "10200",
+            "player": "Rafa Marín",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "11055",
+            "player": "Rasmus Højlund",
+            "shots": 10,
+            "sot": 3
+          },
+          {
+            "player_id": "11961",
+            "player": "Sam Beukema",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "5560",
+            "player": "Scott McTominay",
+            "shots": 9,
+            "sot": 3
+          },
+          {
+            "player_id": "6125",
+            "player": "Stanislav Lobotka",
+            "shots": 4,
+            "sot": 2
+          }
+        ]
+      },
+      {
+        "league": "Serie_A",
+        "team_id": "230",
+        "team": "Parma Calcio 1913",
+        "matches_counted": 6,
+        "players": [
+          {
+            "player_id": "14181",
+            "player": "Abdou-Salam Konate",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "8867",
+            "player": "Adrián Bernabé",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "13948",
+            "player": "Christian Ordóñez",
+            "shots": 4,
+            "sot": 0
+          },
+          {
+            "player_id": "14808",
+            "player": "David Romero",
             "shots": 11,
+            "sot": 7
+          },
+          {
+            "player_id": "5712",
+            "player": "Diego Carlos",
+            "shots": 4,
+            "sot": 2
+          },
+          {
+            "player_id": "15113",
+            "player": "Djibril Diallo",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "8294",
+            "player": "El Bilal Touré",
+            "shots": 10,
             "sot": 5
           },
           {
-            "player_id": "6369",
-            "player": "Ethan Ampadu",
+            "player_id": "11027",
+            "player": "Emanuele Valeri",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "6692",
+            "player": "Enrico Del Prato",
+            "shots": 6,
+            "sot": 0
+          },
+          {
+            "player_id": "11964",
+            "player": "Giovanni Fabbian",
             "shots": 2,
             "sot": 0
           },
           {
-            "player_id": "9944",
-            "player": "Gabriel Gudmundsson",
-            "shots": 1,
-            "sot": 0
+            "player_id": "13097",
+            "player": "Mandela Keita",
+            "shots": 3,
+            "sot": 1
           },
           {
-            "player_id": "5596",
-            "player": "Harry Wilson",
-            "shots": 1,
-            "sot": 0
+            "player_id": "13979",
+            "player": "Mariano Troilo",
+            "shots": 4,
+            "sot": 1
           },
           {
-            "player_id": "6807",
-            "player": "Jaka Bijol",
+            "player_id": "14809",
+            "player": "Matija Frigan",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "14412",
+            "player": "Nesta Elphege",
             "shots": 3,
             "sot": 0
           },
           {
-            "player_id": "7753",
-            "player": "James Justin",
-            "shots": 5,
-            "sot": 2
+            "player_id": "9447",
+            "player": "Niakhate Ndiaye",
+            "shots": 1,
+            "sot": 0
           },
           {
-            "player_id": "9205",
-            "player": "Jayden Bogle",
-            "shots": 8,
+            "player_id": "9061",
+            "player": "Pontus Almqvist",
+            "shots": 1,
+            "sot": 1
+          },
+          {
+            "player_id": "13980",
+            "player": "Sascha Britschgi",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "14804",
+            "player": "Simone Lontani",
+            "shots": 12,
+            "sot": 3
+          },
+          {
+            "player_id": "5311",
+            "player": "Vincent Sierro",
+            "shots": 1,
+            "sot": 0
+          }
+        ]
+      },
+      {
+        "league": "Serie_A",
+        "team_id": "99",
+        "team": "Udinese",
+        "matches_counted": 7,
+        "players": [
+          {
+            "player_id": "9876",
+            "player": "Alessandro Zanoli",
+            "shots": 1,
+            "sot": 0
+          },
+          {
+            "player_id": "1725",
+            "player": "Christian Kabasele",
+            "shots": 2,
+            "sot": 1
+          },
+          {
+            "player_id": "8632",
+            "player": "Enzo Ebosse",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "15065",
+            "player": "Giorgi Chakvetadze",
+            "shots": 6,
+            "sot": 1
+          },
+          {
+            "player_id": "3729",
+            "player": "Hassane Kamara",
+            "shots": 10,
+            "sot": 5
+          },
+          {
+            "player_id": "13811",
+            "player": "Idrissa Gueye",
+            "shots": 9,
             "sot": 4
           },
           {
-            "player_id": "6377",
-            "player": "Joe Rodon",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "6544",
-            "player": "Lukas Nmecha",
-            "shots": 3,
-            "sot": 0
-          },
-          {
-            "player_id": "212",
-            "player": "Nico Elvedi",
-            "shots": 2,
+            "player_id": "13955",
+            "player": "Jakub Piotrowski",
+            "shots": 8,
             "sot": 1
           },
           {
-            "player_id": "11966",
-            "player": "Noah Okafor",
-            "shots": 7,
-            "sot": 1
-          },
-          {
-            "player_id": "7078",
-            "player": "Sean Longstaff",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "13879",
-            "player": "Tarik Muharemovic",
-            "shots": 6,
-            "sot": 2
-          }
-        ]
-      },
-      {
-        "league": "EPL",
-        "team_id": "77",
-        "team": "Sunderland",
-        "matches_counted": 5,
-        "players": [
-          {
-            "player_id": "9789",
-            "player": "Brian Brobbey",
-            "shots": 6,
-            "sot": 0
-          },
-          {
-            "player_id": "13715",
-            "player": "Dan Ballard",
+            "player_id": "10881",
+            "player": "James Abankwah",
             "shots": 2,
             "sot": 0
           },
           {
-            "player_id": "8651",
-            "player": "Enzo Le Fée",
-            "shots": 9,
-            "sot": 2
-          },
-          {
-            "player_id": "204",
-            "player": "Granit Xhaka",
-            "shots": 4,
-            "sot": 1
-          },
-          {
-            "player_id": "9767",
-            "player": "Habib Diarra",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "5261",
-            "player": "Kevin Danso",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "14099",
-            "player": "Luke O&#039;Nien",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "12336",
-            "player": "Malick Fofana",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "14424",
-            "player": "Nilson Angulo",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "13716",
-            "player": "Noah Sadiki",
+            "player_id": "12853",
+            "player": "Jesper Karlström",
             "shots": 5,
-            "sot": 2
-          },
-          {
-            "player_id": "5659",
-            "player": "Nordi Mukiele",
-            "shots": 3,
             "sot": 1
           },
           {
-            "player_id": "11461",
-            "player": "Romaine Mundle",
-            "shots": 1,
+            "player_id": "14386",
+            "player": "Juan Arizala",
+            "shots": 2,
+            "sot": 0
+          },
+          {
+            "player_id": "9993",
+            "player": "Jurgen Ekkelenkamp",
+            "shots": 20,
+            "sot": 5
+          },
+          {
+            "player_id": "1053",
+            "player": "Keinan Davis",
+            "shots": 14,
+            "sot": 3
+          },
+          {
+            "player_id": "13958",
+            "player": "Lennon Miller",
+            "shots": 2,
             "sot": 1
           },
           {
-            "player_id": "5680",
-            "player": "Thomas Meunier",
-            "shots": 5,
-            "sot": 2
-          },
-          {
-            "player_id": "13713",
-            "player": "Trai Hume",
+            "player_id": "12635",
+            "player": "Matteo Palma",
             "shots": 3,
             "sot": 0
           },
           {
-            "player_id": "7148",
-            "player": "Wilson Isidor",
-            "shots": 7,
-            "sot": 2
-          }
-        ]
-      },
-      {
-        "league": "EPL",
-        "team_id": "82",
-        "team": "Tottenham",
-        "matches_counted": 6,
-        "players": [
-          {
-            "player_id": "1688",
-            "player": "Andrew Robertson",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "10184",
-            "player": "Archie Gray",
+            "player_id": "8819",
+            "player": "Mergim Vojvoda",
             "shots": 4,
-            "sot": 1
+            "sot": 0
           },
           {
-            "player_id": "660",
-            "player": "Ben Davies",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "9040",
-            "player": "Conor Gallagher",
+            "player_id": "9561",
+            "player": "Nicolò Bertola",
             "shots": 2,
             "sot": 1
           },
           {
-            "player_id": "1679",
-            "player": "Dominic Solanke",
+            "player_id": "6686",
+            "player": "Nicolo Zaniolo",
             "shots": 8,
             "sot": 0
           },
           {
-            "player_id": "6818",
-            "player": "James Maddison",
-            "shots": 4,
-            "sot": 2
-          },
-          {
-            "player_id": "10807",
-            "player": "Jan Paul van Hecke",
-            "shots": 5,
-            "sot": 2
-          },
-          {
-            "player_id": "12912",
-            "player": "Lucas Bergvall",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "12948",
-            "player": "Mateus Fernandes",
-            "shots": 7,
-            "sot": 2
-          },
-          {
-            "player_id": "9780",
-            "player": "Mathys Tel",
-            "shots": 7,
-            "sot": 1
-          },
-          {
-            "player_id": "10050",
-            "player": "Micky van de Ven",
-            "shots": 4,
-            "sot": 0
-          },
-          {
-            "player_id": "12603",
-            "player": "Mikey Moore",
-            "shots": 4,
-            "sot": 3
-          },
-          {
-            "player_id": "12027",
-            "player": "Mohammed Kudus",
-            "shots": 5,
-            "sot": 0
-          },
-          {
-            "player_id": "8393",
-            "player": "Omar Marmoush",
-            "shots": 10,
-            "sot": 3
-          },
-          {
-            "player_id": "6912",
-            "player": "Pedro Porro",
-            "shots": 7,
-            "sot": 0
-          },
-          {
-            "player_id": "6108",
-            "player": "Rodrigo Bentancur",
+            "player_id": "8728",
+            "player": "Oier Zarraga",
             "shots": 1,
             "sot": 0
           },
           {
-            "player_id": "7958",
-            "player": "Sandro Tonali",
-            "shots": 10,
+            "player_id": "6618",
+            "player": "Oumar Solet",
+            "shots": 3,
             "sot": 1
           },
           {
-            "player_id": "11735",
-            "player": "Sávio",
-            "shots": 6,
-            "sot": 3
+            "player_id": "11531",
+            "player": "Unai Gómez",
+            "shots": 7,
+            "sot": 2
+          },
+          {
+            "player_id": "13956",
+            "player": "Vakoun Bayo",
+            "shots": 3,
+            "sot": 0
           }
         ]
       }
@@ -762,313 +3371,26 @@
   },
   "fixtures": [
     {
-      "match_id": "fd-E0-2026-astonvilla-leeds",
-      "league": "EPL",
-      "league_name": "Premier League",
-      "kickoff_utc": "2026-12-26T12:30:00+00:00",
-      "kickoff_et": "2026-12-26T07:30:00-05:00",
-      "data_cutoff_et": "2026-12-25T17:16:48.975770-05:00",
+      "match_id": "fd-I1-2026-cagliari-genoa",
+      "league": "Serie_A",
+      "league_name": "Serie A",
+      "kickoff_utc": "2027-01-02T11:30:00+00:00",
+      "kickoff_et": "2027-01-02T06:30:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
       "previous_season_label": "2025-26",
-      "home_team": "Aston Villa",
-      "away_team": "Leeds",
-      "home_position": 7,
-      "away_position": 5,
+      "home_team": "Cagliari",
+      "away_team": "Genoa",
+      "home_position": 13,
+      "away_position": 14,
       "home_form": [
         {
-          "date": "2026-12-13",
+          "date": "2026-12-20",
           "venue": "A",
-          "opponent": "Coventry",
-          "opponent_position": 15,
-          "score": "6-0",
-          "T": 17.0,
-          "TA": 8.0,
-          "TR": 14.0,
-          "TAR": 0.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "H",
-          "opponent": "Crystal Palace",
-          "opponent_position": 18,
-          "score": "3-3",
-          "T": 22.0,
-          "TA": 7.0,
-          "TR": 5.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-02",
-          "venue": "H",
-          "opponent": "Everton",
-          "opponent_position": 14,
-          "score": "2-1",
-          "T": 14.0,
-          "TA": 4.0,
-          "TR": 14.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-28",
-          "venue": "A",
-          "opponent": "Ipswich",
-          "opponent_position": 19,
-          "score": "2-2",
-          "T": 21.0,
-          "TA": 8.0,
-          "TR": 14.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "away_form": [
-        {
-          "date": "2026-12-05",
-          "venue": "H",
-          "opponent": "Ipswich",
-          "opponent_position": 19,
-          "score": "2-1",
-          "T": 10.0,
-          "TA": 3.0,
-          "TR": 6.0,
-          "TAR": 1.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-28",
-          "venue": "H",
-          "opponent": "Coventry",
-          "opponent_position": 15,
-          "score": "3-0",
-          "T": 22.0,
-          "TA": 6.0,
-          "TR": 8.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-07",
-          "venue": "H",
-          "opponent": "Tottenham",
-          "opponent_position": 12,
-          "score": "1-0",
-          "T": 16.0,
-          "TA": 4.0,
-          "TR": 7.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-10-31",
-          "venue": "A",
-          "opponent": "Bournemouth",
+          "opponent": "Torino",
           "opponent_position": 11,
-          "score": "0-2",
-          "T": 10.0,
-          "TA": 1.0,
-          "TR": 11.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "home_averages": {
-        "T": 18.5,
-        "TA": 6.75,
-        "TR": 11.75,
-        "TAR": 3.0
-      },
-      "away_averages": {
-        "T": 14.5,
-        "TA": 3.5,
-        "TR": 8.0,
-        "TAR": 3.25
-      },
-      "h2h": [
-        {
-          "date": "2025-11-23",
-          "fixture": "Leeds vs Aston Villa",
-          "score": "1-2",
-          "home_team": "Leeds",
-          "away_team": "Aston Villa",
-          "team_a_T": 14.0,
-          "team_a_TA": 3.0,
-          "team_b_T": 14.0,
-          "team_b_TA": 5.0,
-          "same_venue": false
-        },
-        {
-          "date": "2026-02-21",
-          "fixture": "Aston Villa vs Leeds",
-          "score": "1-1",
-          "home_team": "Aston Villa",
-          "away_team": "Leeds",
-          "team_a_T": 16.0,
-          "team_a_TA": 4.0,
-          "team_b_T": 14.0,
-          "team_b_TA": 4.0,
-          "same_venue": true
-        }
-      ],
-      "home_components": {
-        "current_form": {
-          "T": 18.5,
-          "TA": 6.75,
-          "TR": 11.75,
-          "TAR": 3.0
-        },
-        "same_venue_h2h": {
-          "T": 16.0,
-          "TA": 4.0
-        },
-        "two_h2h_average": {
-          "T": 15.0,
-          "TA": 3.5
-        }
-      },
-      "away_components": {
-        "current_form": {
-          "T": 14.5,
-          "TA": 3.5,
-          "TR": 8.0,
-          "TAR": 3.25
-        },
-        "same_venue_h2h": {
-          "T": 14.0,
-          "TA": 4.0
-        },
-        "two_h2h_average": {
-          "T": 14.0,
-          "TA": 4.5
-        }
-      },
-      "components": {
-        "T1": 33.0,
-        "TA1": 10.25,
-        "T2": 30.0,
-        "TA2": 8.0,
-        "T3": 29.0,
-        "TA3": 8.0
-      },
-      "forecasts": {
-        "home_shots": 16.5,
-        "away_shots": 14.166666666666666,
-        "combined_shots": 30.666666666666668,
-        "home_sot": 4.75,
-        "away_sot": 4.0,
-        "combined_sot": 8.75
-      }
-    },
-    {
-      "match_id": "fd-E0-2026-everton-sunderland",
-      "league": "EPL",
-      "league_name": "Premier League",
-      "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "kickoff_et": "2026-12-26T10:00:00-05:00",
-      "data_cutoff_et": "2026-12-25T17:16:48.975770-05:00",
-      "previous_season_label": "2025-26",
-      "home_team": "Everton",
-      "away_team": "Sunderland",
-      "home_position": 14,
-      "away_position": 16,
-      "home_form": [
-        {
-          "date": "2026-12-20",
-          "venue": "A",
-          "opponent": "Nottingham Forest",
-          "opponent_position": 13,
-          "score": "1-2",
-          "T": 8.0,
-          "TA": 3.0,
-          "TR": 18.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-13",
-          "venue": "A",
-          "opponent": "Brighton",
-          "opponent_position": 3,
-          "score": "1-2",
-          "T": 13.0,
-          "TA": 3.0,
-          "TR": 18.0,
-          "TAR": 6.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-06",
-          "venue": "H",
-          "opponent": "Fulham",
-          "opponent_position": 17,
-          "score": "2-2",
-          "T": 20.0,
-          "TA": 6.0,
-          "TR": 15.0,
-          "TAR": 6.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-02",
-          "venue": "A",
-          "opponent": "Aston Villa",
-          "opponent_position": 7,
-          "score": "1-2",
-          "T": 14.0,
-          "TA": 3.0,
-          "TR": 14.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "away_form": [
-        {
-          "date": "2026-12-20",
-          "venue": "H",
-          "opponent": "Crystal Palace",
-          "opponent_position": 18,
-          "score": "2-2",
-          "T": 16.0,
+          "score": "0-1",
+          "T": 12.0,
           "TA": 5.0,
-          "TR": 7.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-13",
-          "venue": "H",
-          "opponent": "Nottingham Forest",
-          "opponent_position": 13,
-          "score": "2-2",
-          "T": 13.0,
-          "TA": 3.0,
           "TR": 13.0,
           "TAR": 5.0,
           "red_card": false,
@@ -1076,401 +3398,473 @@
           "red_card_players": []
         },
         {
+          "date": "2026-12-12",
+          "venue": "H",
+          "opponent": "Venezia",
+          "opponent_position": 19,
+          "score": "0-0",
+          "T": 16.0,
+          "TA": 4.0,
+          "TR": 11.0,
+          "TAR": 1.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
           "date": "2026-11-21",
           "venue": "A",
-          "opponent": "Aston Villa",
-          "opponent_position": 7,
-          "score": "0-0",
-          "T": 7.0,
+          "opponent": "Como",
+          "opponent_position": 5,
+          "score": "0-2",
+          "T": 6.0,
           "TA": 1.0,
-          "TR": 19.0,
+          "TR": 10.0,
+          "TAR": 6.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-07",
+          "venue": "H",
+          "opponent": "Frosinone",
+          "opponent_position": 7,
+          "score": "1-0",
+          "T": 14.0,
+          "TA": 4.0,
+          "TR": 29.0,
+          "TAR": 9.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-20",
+          "venue": "H",
+          "opponent": "Udinese",
+          "opponent_position": 18,
+          "score": "0-2",
+          "T": 9.0,
+          "TA": 2.0,
+          "TR": 13.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-14",
+          "venue": "A",
+          "opponent": "Atalanta",
+          "opponent_position": 9,
+          "score": "0-3",
+          "T": 12.0,
+          "TA": 3.0,
+          "TR": 20.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "H",
+          "opponent": "Torino",
+          "opponent_position": 11,
+          "score": "2-2",
+          "T": 12.0,
+          "TA": 3.0,
+          "TR": 15.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-22",
+          "venue": "A",
+          "opponent": "Sassuolo",
+          "opponent_position": 15,
+          "score": "2-0",
+          "T": 11.0,
+          "TA": 5.0,
+          "TR": 25.0,
+          "TAR": 7.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 12.0,
+        "TA": 3.5,
+        "TR": 15.75,
+        "TAR": 5.25
+      },
+      "away_averages": {
+        "T": 11.0,
+        "TA": 3.25,
+        "TR": 18.25,
+        "TAR": 6.75
+      },
+      "h2h": [
+        {
+          "date": "2025-11-22",
+          "fixture": "Cagliari vs Genoa",
+          "score": "3-3",
+          "home_team": "Cagliari",
+          "away_team": "Genoa",
+          "team_a_T": 11.0,
+          "team_a_TA": 5.0,
+          "team_b_T": 13.0,
+          "team_b_TA": 8.0,
+          "same_venue": true
+        },
+        {
+          "date": "2026-01-12",
+          "fixture": "Genoa vs Cagliari",
+          "score": "3-0",
+          "home_team": "Genoa",
+          "away_team": "Cagliari",
+          "team_a_T": 15.0,
+          "team_a_TA": 3.0,
+          "team_b_T": 11.0,
+          "team_b_TA": 7.0,
+          "same_venue": false
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 12.0,
+          "TA": 3.5,
+          "TR": 15.75,
+          "TAR": 5.25
+        },
+        "same_venue_h2h": {
+          "T": 11.0,
+          "TA": 5.0
+        },
+        "two_h2h_average": {
+          "T": 13.0,
+          "TA": 4.0
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 11.0,
+          "TA": 3.25,
+          "TR": 18.25,
+          "TAR": 6.75
+        },
+        "same_venue_h2h": {
+          "T": 13.0,
+          "TA": 8.0
+        },
+        "two_h2h_average": {
+          "T": 12.0,
+          "TA": 7.5
+        }
+      },
+      "components": {
+        "T1": 23.0,
+        "TA1": 6.75,
+        "T2": 24.0,
+        "TA2": 13.0,
+        "T3": 25.0,
+        "TA3": 11.5
+      },
+      "forecasts": {
+        "home_shots": 12.0,
+        "away_shots": 12.0,
+        "combined_shots": 24.0,
+        "home_sot": 4.166666666666667,
+        "away_sot": 6.25,
+        "combined_sot": 10.416666666666666
+      }
+    },
+    {
+      "match_id": "fd-I1-2026-fiorentina-lazio",
+      "league": "Serie_A",
+      "league_name": "Serie A",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "kickoff_et": "2027-01-02T09:00:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Fiorentina",
+      "away_team": "Lazio",
+      "home_position": 17,
+      "away_position": 1,
+      "home_form": [
+        {
+          "date": "2026-12-13",
+          "venue": "A",
+          "opponent": "Parma Calcio 1913",
+          "opponent_position": 20,
+          "score": "0-1",
+          "T": 21.0,
+          "TA": 3.0,
+          "TR": 13.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-29",
+          "venue": "A",
+          "opponent": "Udinese",
+          "opponent_position": 18,
+          "score": "0-1",
+          "T": 7.0,
+          "TA": 3.0,
+          "TR": 14.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-23",
+          "venue": "A",
+          "opponent": "Monza",
+          "opponent_position": 12,
+          "score": "0-3",
+          "T": 17.0,
+          "TA": 8.0,
+          "TR": 13.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-02",
+          "venue": "A",
+          "opponent": "Sassuolo",
+          "opponent_position": 15,
+          "score": "4-2",
+          "T": 15.0,
+          "TA": 6.0,
+          "TR": 7.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-18",
+          "venue": "A",
+          "opponent": "Frosinone",
+          "opponent_position": 7,
+          "score": "6-2",
+          "T": 17.0,
+          "TA": 9.0,
+          "TR": 21.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-13",
+          "venue": "H",
+          "opponent": "Roma",
+          "opponent_position": 4,
+          "score": "2-1",
+          "T": 6.0,
+          "TA": 2.0,
+          "TR": 18.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-28",
+          "venue": "A",
+          "opponent": "Torino",
+          "opponent_position": 11,
+          "score": "2-1",
+          "T": 20.0,
+          "TA": 4.0,
+          "TR": 12.0,
           "TAR": 7.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
         },
         {
-          "date": "2026-10-25",
+          "date": "2026-11-21",
           "venue": "H",
-          "opponent": "Leeds",
-          "opponent_position": 5,
-          "score": "0-0",
-          "T": 15.0,
-          "TA": 4.0,
-          "TR": 11.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "home_averages": {
-        "T": 13.75,
-        "TA": 3.75,
-        "TR": 16.25,
-        "TAR": 5.25
-      },
-      "away_averages": {
-        "T": 12.75,
-        "TA": 3.25,
-        "TR": 12.5,
-        "TAR": 5.0
-      },
-      "h2h": [
-        {
-          "date": "2025-11-03",
-          "fixture": "Sunderland vs Everton",
-          "score": "1-1",
-          "home_team": "Sunderland",
-          "away_team": "Everton",
-          "team_a_T": 8.0,
-          "team_a_TA": 2.0,
-          "team_b_T": 17.0,
-          "team_b_TA": 3.0,
-          "same_venue": false
-        },
-        {
-          "date": "2026-05-17",
-          "fixture": "Everton vs Sunderland",
-          "score": "1-3",
-          "home_team": "Everton",
-          "away_team": "Sunderland",
-          "team_a_T": 10.0,
-          "team_a_TA": 4.0,
-          "team_b_T": 7.0,
-          "team_b_TA": 3.0,
-          "same_venue": true
-        }
-      ],
-      "home_components": {
-        "current_form": {
-          "T": 13.75,
-          "TA": 3.75,
-          "TR": 16.25,
-          "TAR": 5.25
-        },
-        "same_venue_h2h": {
+          "opponent": "Lecce",
+          "opponent_position": 16,
+          "score": "3-0",
           "T": 10.0,
-          "TA": 4.0
-        },
-        "two_h2h_average": {
-          "T": 9.0,
-          "TA": 3.0
-        }
-      },
-      "away_components": {
-        "current_form": {
-          "T": 12.75,
-          "TA": 3.25,
-          "TR": 12.5,
-          "TAR": 5.0
-        },
-        "same_venue_h2h": {
-          "T": 7.0,
-          "TA": 3.0
-        },
-        "two_h2h_average": {
-          "T": 12.0,
-          "TA": 3.0
-        }
-      },
-      "components": {
-        "T1": 26.5,
-        "TA1": 7.0,
-        "T2": 17.0,
-        "TA2": 7.0,
-        "T3": 21.0,
-        "TA3": 6.0
-      },
-      "forecasts": {
-        "home_shots": 10.916666666666666,
-        "away_shots": 10.583333333333334,
-        "combined_shots": 21.5,
-        "home_sot": 3.5833333333333335,
-        "away_sot": 3.0833333333333335,
-        "combined_sot": 6.666666666666667
-      }
-    },
-    {
-      "match_id": "fd-E0-2026-fulham-brighton",
-      "league": "EPL",
-      "league_name": "Premier League",
-      "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "kickoff_et": "2026-12-26T10:00:00-05:00",
-      "data_cutoff_et": "2026-12-25T17:16:48.975770-05:00",
-      "previous_season_label": "2025-26",
-      "home_team": "Fulham",
-      "away_team": "Brighton",
-      "home_position": 17,
-      "away_position": 3,
-      "home_form": [
-        {
-          "date": "2026-12-12",
-          "venue": "H",
-          "opponent": "Brentford",
-          "opponent_position": 6,
-          "score": "0-2",
-          "T": 22.0,
-          "TA": 7.0,
-          "TR": 13.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-06",
-          "venue": "A",
-          "opponent": "Everton",
-          "opponent_position": 14,
-          "score": "2-2",
-          "T": 15.0,
           "TA": 6.0,
-          "TR": 20.0,
-          "TAR": 6.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-03",
-          "venue": "A",
-          "opponent": "Tottenham",
-          "opponent_position": 12,
-          "score": "1-1",
-          "T": 9.0,
-          "TA": 2.0,
-          "TR": 12.0,
-          "TAR": 1.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-07",
-          "venue": "H",
-          "opponent": "Newcastle United",
-          "opponent_position": 8,
-          "score": "1-1",
-          "T": 11.0,
-          "TA": 5.0,
-          "TR": 9.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "away_form": [
-        {
-          "date": "2026-12-20",
-          "venue": "H",
-          "opponent": "Ipswich",
-          "opponent_position": 19,
-          "score": "4-0",
-          "T": 26.0,
-          "TA": 9.0,
-          "TR": 6.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-13",
-          "venue": "H",
-          "opponent": "Everton",
-          "opponent_position": 14,
-          "score": "2-1",
-          "T": 18.0,
-          "TA": 6.0,
-          "TR": 13.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "A",
-          "opponent": "Nottingham Forest",
-          "opponent_position": 13,
-          "score": "0-0",
-          "T": 16.0,
-          "TA": 1.0,
-          "TR": 14.0,
+          "TR": 10.0,
           "TAR": 2.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
-        },
-        {
-          "date": "2026-12-02",
-          "venue": "A",
-          "opponent": "Bournemouth",
-          "opponent_position": 11,
-          "score": "0-0",
-          "T": 15.0,
-          "TA": 3.0,
-          "TR": 13.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
         }
       ],
       "home_averages": {
-        "T": 14.25,
+        "T": 15.0,
         "TA": 5.0,
-        "TR": 13.5,
-        "TAR": 4.0
+        "TR": 11.75,
+        "TAR": 3.25
       },
       "away_averages": {
-        "T": 18.75,
-        "TA": 4.75,
-        "TR": 11.5,
-        "TAR": 3.25
+        "T": 13.25,
+        "TA": 5.25,
+        "TR": 15.25,
+        "TAR": 4.75
       },
       "h2h": [
         {
-          "date": "2025-08-16",
-          "fixture": "Brighton vs Fulham",
-          "score": "1-1",
-          "home_team": "Brighton",
-          "away_team": "Fulham",
-          "team_a_T": 7.0,
-          "team_a_TA": 2.0,
-          "team_b_T": 10.0,
-          "team_b_TA": 4.0,
+          "date": "2026-01-07",
+          "fixture": "Lazio vs Fiorentina",
+          "score": "2-2",
+          "home_team": "Lazio",
+          "away_team": "Fiorentina",
+          "team_a_T": 8.0,
+          "team_a_TA": 5.0,
+          "team_b_T": 17.0,
+          "team_b_TA": 9.0,
           "same_venue": false
         },
         {
-          "date": "2026-01-24",
-          "fixture": "Fulham vs Brighton",
-          "score": "2-1",
-          "home_team": "Fulham",
-          "away_team": "Brighton",
-          "team_a_T": 12.0,
-          "team_a_TA": 4.0,
+          "date": "2026-04-13",
+          "fixture": "Fiorentina vs Lazio",
+          "score": "1-0",
+          "home_team": "Fiorentina",
+          "away_team": "Lazio",
+          "team_a_T": 8.0,
+          "team_a_TA": 2.0,
           "team_b_T": 13.0,
-          "team_b_TA": 5.0,
+          "team_b_TA": 6.0,
           "same_venue": true
         }
       ],
       "home_components": {
         "current_form": {
-          "T": 14.25,
+          "T": 15.0,
           "TA": 5.0,
-          "TR": 13.5,
-          "TAR": 4.0
-        },
-        "same_venue_h2h": {
-          "T": 12.0,
-          "TA": 4.0
-        },
-        "two_h2h_average": {
-          "T": 9.5,
-          "TA": 3.0
-        }
-      },
-      "away_components": {
-        "current_form": {
-          "T": 18.75,
-          "TA": 4.75,
-          "TR": 11.5,
+          "TR": 11.75,
           "TAR": 3.25
         },
         "same_venue_h2h": {
-          "T": 13.0,
-          "TA": 5.0
+          "T": 8.0,
+          "TA": 2.0
         },
         "two_h2h_average": {
-          "T": 11.5,
-          "TA": 4.5
+          "T": 8.0,
+          "TA": 3.5
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 13.25,
+          "TA": 5.25,
+          "TR": 15.25,
+          "TAR": 4.75
+        },
+        "same_venue_h2h": {
+          "T": 13.0,
+          "TA": 6.0
+        },
+        "two_h2h_average": {
+          "T": 15.0,
+          "TA": 7.5
         }
       },
       "components": {
-        "T1": 33.0,
-        "TA1": 9.75,
-        "T2": 25.0,
-        "TA2": 9.0,
-        "T3": 21.0,
-        "TA3": 7.5
+        "T1": 28.25,
+        "TA1": 10.25,
+        "T2": 21.0,
+        "TA2": 8.0,
+        "T3": 23.0,
+        "TA3": 11.0
       },
       "forecasts": {
-        "home_shots": 11.916666666666666,
-        "away_shots": 14.416666666666666,
-        "combined_shots": 26.333333333333332,
-        "home_sot": 4.0,
-        "away_sot": 4.75,
-        "combined_sot": 8.75
+        "home_shots": 10.333333333333334,
+        "away_shots": 13.75,
+        "combined_shots": 24.083333333333332,
+        "home_sot": 3.5,
+        "away_sot": 6.25,
+        "combined_sot": 9.75
       }
     },
     {
-      "match_id": "fd-E0-2026-tottenham-bournemouth",
-      "league": "EPL",
-      "league_name": "Premier League",
-      "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "kickoff_et": "2026-12-26T10:00:00-05:00",
-      "data_cutoff_et": "2026-12-25T17:16:48.975770-05:00",
+      "match_id": "fd-SP1-2026-levante-valencia",
+      "league": "La_liga",
+      "league_name": "La Liga",
+      "kickoff_utc": "2027-01-02T15:15:00+00:00",
+      "kickoff_et": "2027-01-02T10:15:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
       "previous_season_label": "2025-26",
-      "home_team": "Tottenham",
-      "away_team": "Bournemouth",
-      "home_position": 12,
-      "away_position": 11,
+      "home_team": "Levante",
+      "away_team": "Valencia",
+      "home_position": 18,
+      "away_position": 15,
       "home_form": [
         {
-          "date": "2026-12-14",
+          "date": "2026-12-05",
           "venue": "A",
-          "opponent": "Hull",
-          "opponent_position": 9,
-          "score": "0-2",
-          "T": 21.0,
-          "TA": 6.0,
-          "TR": 11.0,
-          "TAR": 5.0,
+          "opponent": "Rayo Vallecano",
+          "opponent_position": 11,
+          "score": "1-2",
+          "T": 14.0,
+          "TA": 4.0,
+          "TR": 24.0,
+          "TAR": 7.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-11-27",
           "venue": "H",
-          "opponent": "Fulham",
-          "opponent_position": 17,
+          "opponent": "Racing Santander",
+          "opponent_position": 12,
+          "score": "1-3",
+          "T": 23.0,
+          "TA": 3.0,
+          "TR": 15.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-23",
+          "venue": "H",
+          "opponent": "Elche",
+          "opponent_position": 19,
           "score": "1-1",
-          "T": 12.0,
-          "TA": 1.0,
-          "TR": 9.0,
+          "T": 18.0,
+          "TA": 2.0,
+          "TR": 4.0,
           "TAR": 2.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
         },
         {
-          "date": "2026-11-21",
-          "venue": "H",
-          "opponent": "Ipswich",
-          "opponent_position": 19,
-          "score": "2-0",
-          "T": 18.0,
-          "TA": 9.0,
-          "TR": 11.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-07",
+          "date": "2026-11-08",
           "venue": "A",
-          "opponent": "Leeds",
-          "opponent_position": 5,
-          "score": "0-1",
-          "T": 7.0,
-          "TA": 4.0,
-          "TR": 16.0,
-          "TAR": 4.0,
+          "opponent": "Celta Vigo",
+          "opponent_position": 17,
+          "score": "0-0",
+          "T": 6.0,
+          "TA": 0.0,
+          "TR": 23.0,
+          "TAR": 8.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
@@ -1480,13 +3874,815 @@
         {
           "date": "2026-12-19",
           "venue": "H",
-          "opponent": "Coventry",
+          "opponent": "Espanyol",
+          "opponent_position": 10,
+          "score": "0-2",
+          "T": 14.0,
+          "TA": 4.0,
+          "TR": 13.0,
+          "TAR": 6.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-29",
+          "venue": "H",
+          "opponent": "Osasuna",
+          "opponent_position": 14,
+          "score": "1-1",
+          "T": 13.0,
+          "TA": 3.0,
+          "TR": 13.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "A",
+          "opponent": "Rayo Vallecano",
+          "opponent_position": 11,
+          "score": "1-0",
+          "T": 11.0,
+          "TA": 2.0,
+          "TR": 21.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "A",
+          "opponent": "Elche",
+          "opponent_position": 19,
+          "score": "1-0",
+          "T": 5.0,
+          "TA": 3.0,
+          "TR": 16.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 15.25,
+        "TA": 2.25,
+        "TR": 16.5,
+        "TAR": 6.25
+      },
+      "away_averages": {
+        "T": 10.75,
+        "TA": 3.0,
+        "TR": 15.75,
+        "TAR": 4.75
+      },
+      "h2h": [
+        {
+          "date": "2025-11-21",
+          "fixture": "Valencia vs Levante",
+          "score": "1-0",
+          "home_team": "Valencia",
+          "away_team": "Levante",
+          "team_a_T": 8.0,
+          "team_a_TA": 1.0,
+          "team_b_T": 14.0,
+          "team_b_TA": 3.0,
+          "same_venue": false
+        },
+        {
+          "date": "2026-02-15",
+          "fixture": "Levante vs Valencia",
+          "score": "0-2",
+          "home_team": "Levante",
+          "away_team": "Valencia",
+          "team_a_T": 9.0,
+          "team_a_TA": 1.0,
+          "team_b_T": 5.0,
+          "team_b_TA": 2.0,
+          "same_venue": true
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 15.25,
+          "TA": 2.25,
+          "TR": 16.5,
+          "TAR": 6.25
+        },
+        "same_venue_h2h": {
+          "T": 9.0,
+          "TA": 1.0
+        },
+        "two_h2h_average": {
+          "T": 8.5,
+          "TA": 1.0
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 10.75,
+          "TA": 3.0,
+          "TR": 15.75,
+          "TAR": 4.75
+        },
+        "same_venue_h2h": {
+          "T": 5.0,
+          "TA": 2.0
+        },
+        "two_h2h_average": {
+          "T": 9.5,
+          "TA": 2.5
+        }
+      },
+      "components": {
+        "T1": 26.0,
+        "TA1": 5.25,
+        "T2": 14.0,
+        "TA2": 3.0,
+        "T3": 18.0,
+        "TA3": 3.5
+      },
+      "forecasts": {
+        "home_shots": 10.916666666666666,
+        "away_shots": 8.416666666666666,
+        "combined_shots": 19.333333333333332,
+        "home_sot": 1.4166666666666667,
+        "away_sot": 2.5,
+        "combined_sot": 3.9166666666666665
+      }
+    },
+    {
+      "match_id": "fd-F1-2026-brest-marseille",
+      "league": "Ligue_1",
+      "league_name": "Ligue 1",
+      "kickoff_utc": "2027-01-02T16:00:00+00:00",
+      "kickoff_et": "2027-01-02T11:00:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Brest",
+      "away_team": "Marseille",
+      "home_position": 9,
+      "away_position": 2,
+      "home_form": [
+        {
+          "date": "2026-12-12",
+          "venue": "H",
+          "opponent": "Troyes",
+          "opponent_position": 14,
+          "score": "0-1",
+          "T": 13.0,
+          "TA": 7.0,
+          "TR": 11.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "A",
+          "opponent": "Rennes",
+          "opponent_position": 6,
+          "score": "3-4",
+          "T": 11.0,
+          "TA": 3.0,
+          "TR": 18.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-27",
+          "venue": "H",
+          "opponent": "Paris FC",
+          "opponent_position": 3,
+          "score": "1-0",
+          "T": 17.0,
+          "TA": 3.0,
+          "TR": 18.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "A",
+          "opponent": "Strasbourg",
+          "opponent_position": 15,
+          "score": "1-0",
+          "T": 16.0,
+          "TA": 2.0,
+          "TR": 15.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-13",
+          "venue": "A",
+          "opponent": "Lyon",
+          "opponent_position": 4,
+          "score": "2-1",
+          "T": 6.0,
+          "TA": 3.0,
+          "TR": 26.0,
+          "TAR": 7.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "H",
+          "opponent": "Nice",
+          "opponent_position": 11,
+          "score": "1-0",
+          "T": 19.0,
+          "TA": 5.0,
+          "TR": 12.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-22",
+          "venue": "H",
+          "opponent": "Le Mans",
+          "opponent_position": 13,
+          "score": "2-3",
+          "T": 11.0,
+          "TA": 5.0,
+          "TR": 19.0,
+          "TAR": 9.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-08",
+          "venue": "A",
+          "opponent": "Lens",
+          "opponent_position": 10,
+          "score": "2-1",
+          "T": 16.0,
+          "TA": 5.0,
+          "TR": 13.0,
+          "TAR": 6.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 14.25,
+        "TA": 3.75,
+        "TR": 15.5,
+        "TAR": 5.75
+      },
+      "away_averages": {
+        "T": 13.0,
+        "TA": 4.5,
+        "TR": 17.5,
+        "TAR": 6.5
+      },
+      "h2h": [
+        {
+          "date": "2025-11-08",
+          "fixture": "Marseille vs Brest",
+          "score": "3-0",
+          "home_team": "Marseille",
+          "away_team": "Brest",
+          "team_a_T": 4.0,
+          "team_a_TA": 2.0,
+          "team_b_T": 19.0,
+          "team_b_TA": 7.0,
+          "same_venue": false
+        },
+        {
+          "date": "2026-02-20",
+          "fixture": "Brest vs Marseille",
+          "score": "2-0",
+          "home_team": "Brest",
+          "away_team": "Marseille",
+          "team_a_T": 12.0,
+          "team_a_TA": 4.0,
+          "team_b_T": 17.0,
+          "team_b_TA": 4.0,
+          "same_venue": true
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 14.25,
+          "TA": 3.75,
+          "TR": 15.5,
+          "TAR": 5.75
+        },
+        "same_venue_h2h": {
+          "T": 12.0,
+          "TA": 4.0
+        },
+        "two_h2h_average": {
+          "T": 8.0,
+          "TA": 3.0
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 13.0,
+          "TA": 4.5,
+          "TR": 17.5,
+          "TAR": 6.5
+        },
+        "same_venue_h2h": {
+          "T": 17.0,
+          "TA": 4.0
+        },
+        "two_h2h_average": {
+          "T": 18.0,
+          "TA": 5.5
+        }
+      },
+      "components": {
+        "T1": 27.25,
+        "TA1": 8.25,
+        "T2": 29.0,
+        "TA2": 8.0,
+        "T3": 26.0,
+        "TA3": 8.5
+      },
+      "forecasts": {
+        "home_shots": 11.416666666666666,
+        "away_shots": 16.0,
+        "combined_shots": 27.416666666666668,
+        "home_sot": 3.5833333333333335,
+        "away_sot": 4.666666666666667,
+        "combined_sot": 8.25
+      }
+    },
+    {
+      "match_id": "fd-SP1-2026-sociedad-osasuna",
+      "league": "La_liga",
+      "league_name": "La Liga",
+      "kickoff_utc": "2027-01-02T17:30:00+00:00",
+      "kickoff_et": "2027-01-02T12:30:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Real Sociedad",
+      "away_team": "Osasuna",
+      "home_position": 8,
+      "away_position": 14,
+      "home_form": [
+        {
+          "date": "2026-12-05",
+          "venue": "A",
+          "opponent": "Villarreal",
+          "opponent_position": 7,
+          "score": "1-3",
+          "T": 12.0,
+          "TA": 2.0,
+          "TR": 19.0,
+          "TAR": 7.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-29",
+          "venue": "H",
+          "opponent": "Sevilla",
+          "opponent_position": 5,
+          "score": "2-4",
+          "T": 20.0,
+          "TA": 9.0,
+          "TR": 9.0,
+          "TAR": 7.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-22",
+          "venue": "A",
+          "opponent": "Racing Santander",
+          "opponent_position": 12,
+          "score": "2-3",
+          "T": 31.0,
+          "TA": 7.0,
+          "TR": 12.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-08",
+          "venue": "H",
+          "opponent": "Rayo Vallecano",
+          "opponent_position": 11,
+          "score": "1-0",
+          "T": 17.0,
+          "TA": 3.0,
+          "TR": 11.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-06",
+          "venue": "H",
+          "opponent": "Elche",
+          "opponent_position": 19,
+          "score": "2-0",
+          "T": 11.0,
+          "TA": 4.0,
+          "TR": 15.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-29",
+          "venue": "A",
+          "opponent": "Valencia",
           "opponent_position": 15,
           "score": "1-1",
-          "T": 22.0,
-          "TA": 8.0,
-          "TR": 7.0,
+          "T": 13.0,
+          "TA": 5.0,
+          "TR": 13.0,
           "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-07",
+          "venue": "H",
+          "opponent": "Athletic Club",
+          "opponent_position": 6,
+          "score": "1-1",
+          "T": 17.0,
+          "TA": 5.0,
+          "TR": 16.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-02",
+          "venue": "A",
+          "opponent": "Deportivo La Coruna",
+          "opponent_position": 13,
+          "score": "1-2",
+          "T": 11.0,
+          "TA": 2.0,
+          "TR": 18.0,
+          "TAR": 7.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 20.0,
+        "TA": 5.25,
+        "TR": 12.75,
+        "TAR": 6.25
+      },
+      "away_averages": {
+        "T": 13.0,
+        "TA": 4.0,
+        "TR": 15.5,
+        "TAR": 4.5
+      },
+      "h2h": [
+        {
+          "date": "2025-11-22",
+          "fixture": "Osasuna vs Real Sociedad",
+          "score": "1-3",
+          "home_team": "Osasuna",
+          "away_team": "Real Sociedad",
+          "team_a_T": 19.0,
+          "team_a_TA": 9.0,
+          "team_b_T": 14.0,
+          "team_b_TA": 4.0,
+          "same_venue": false
+        },
+        {
+          "date": "2026-03-15",
+          "fixture": "Real Sociedad vs Osasuna",
+          "score": "3-1",
+          "home_team": "Real Sociedad",
+          "away_team": "Osasuna",
+          "team_a_T": 14.0,
+          "team_a_TA": 6.0,
+          "team_b_T": 13.0,
+          "team_b_TA": 5.0,
+          "same_venue": true
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 20.0,
+          "TA": 5.25,
+          "TR": 12.75,
+          "TAR": 6.25
+        },
+        "same_venue_h2h": {
+          "T": 14.0,
+          "TA": 6.0
+        },
+        "two_h2h_average": {
+          "T": 16.5,
+          "TA": 7.5
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 13.0,
+          "TA": 4.0,
+          "TR": 15.5,
+          "TAR": 4.5
+        },
+        "same_venue_h2h": {
+          "T": 13.0,
+          "TA": 5.0
+        },
+        "two_h2h_average": {
+          "T": 13.5,
+          "TA": 4.5
+        }
+      },
+      "components": {
+        "T1": 33.0,
+        "TA1": 9.25,
+        "T2": 27.0,
+        "TA2": 11.0,
+        "T3": 30.0,
+        "TA3": 12.0
+      },
+      "forecasts": {
+        "home_shots": 16.833333333333332,
+        "away_shots": 13.166666666666666,
+        "combined_shots": 30.0,
+        "home_sot": 6.25,
+        "away_sot": 4.5,
+        "combined_sot": 10.75
+      }
+    },
+    {
+      "match_id": "fd-F1-2026-lorient-auxerre",
+      "league": "Ligue_1",
+      "league_name": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00+00:00",
+      "kickoff_et": "2027-01-02T15:00:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Lorient",
+      "away_team": "Auxerre",
+      "home_position": 8,
+      "away_position": 16,
+      "home_form": [
+        {
+          "date": "2026-12-05",
+          "venue": "A",
+          "opponent": "Strasbourg",
+          "opponent_position": 15,
+          "score": "2-0",
+          "T": 10.0,
+          "TA": 5.0,
+          "TR": 20.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-08",
+          "venue": "A",
+          "opponent": "Le Havre",
+          "opponent_position": 18,
+          "score": "2-0",
+          "T": 7.0,
+          "TA": 3.0,
+          "TR": 21.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-02",
+          "venue": "H",
+          "opponent": "Brest",
+          "opponent_position": 9,
+          "score": "0-2",
+          "T": 15.0,
+          "TA": 0.0,
+          "TR": 12.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "A",
+          "opponent": "Angers",
+          "opponent_position": 17,
+          "score": "0-0",
+          "T": 9.0,
+          "TA": 1.0,
+          "TR": 8.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-11",
+          "venue": "H",
+          "opponent": "Toulouse",
+          "opponent_position": 12,
+          "score": "1-1",
+          "T": 10.0,
+          "TA": 3.0,
+          "TR": 16.0,
+          "TAR": 6.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "A",
+          "opponent": "Lille",
+          "opponent_position": 7,
+          "score": "1-1",
+          "T": 8.0,
+          "TA": 3.0,
+          "TR": 32.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "A",
+          "opponent": "Monaco",
+          "opponent_position": 5,
+          "score": "1-1",
+          "T": 6.0,
+          "TA": 2.0,
+          "TR": 15.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-07",
+          "venue": "H",
+          "opponent": "Paris FC",
+          "opponent_position": 3,
+          "score": "0-1",
+          "T": 7.0,
+          "TA": 2.0,
+          "TR": 10.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 10.25,
+        "TA": 2.25,
+        "TR": 15.25,
+        "TAR": 4.75
+      },
+      "away_averages": {
+        "T": 7.75,
+        "TA": 2.5,
+        "TR": 18.25,
+        "TAR": 4.5
+      },
+      "h2h": [
+        {
+          "date": "2025-08-17",
+          "fixture": "Auxerre vs Lorient",
+          "score": "1-0",
+          "home_team": "Auxerre",
+          "away_team": "Lorient",
+          "team_a_T": 14.0,
+          "team_a_TA": 3.0,
+          "team_b_T": 7.0,
+          "team_b_TA": 3.0,
+          "same_venue": false
+        },
+        {
+          "date": "2026-03-01",
+          "fixture": "Lorient vs Auxerre",
+          "score": "2-2",
+          "home_team": "Lorient",
+          "away_team": "Auxerre",
+          "team_a_T": 15.0,
+          "team_a_TA": 5.0,
+          "team_b_T": 10.0,
+          "team_b_TA": 3.0,
+          "same_venue": true
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 10.25,
+          "TA": 2.25,
+          "TR": 15.25,
+          "TAR": 4.75
+        },
+        "same_venue_h2h": {
+          "T": 15.0,
+          "TA": 5.0
+        },
+        "two_h2h_average": {
+          "T": 14.5,
+          "TA": 4.0
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 7.75,
+          "TA": 2.5,
+          "TR": 18.25,
+          "TAR": 4.5
+        },
+        "same_venue_h2h": {
+          "T": 10.0,
+          "TA": 3.0
+        },
+        "two_h2h_average": {
+          "T": 8.5,
+          "TA": 3.0
+        }
+      },
+      "components": {
+        "T1": 18.0,
+        "TA1": 4.75,
+        "T2": 25.0,
+        "TA2": 8.0,
+        "T3": 23.0,
+        "TA3": 7.0
+      },
+      "forecasts": {
+        "home_shots": 13.25,
+        "away_shots": 8.75,
+        "combined_shots": 22.0,
+        "home_sot": 3.75,
+        "away_sot": 2.8333333333333335,
+        "combined_sot": 6.583333333333333
+      }
+    },
+    {
+      "match_id": "fd-F1-2026-monaco-nice",
+      "league": "Ligue_1",
+      "league_name": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00+00:00",
+      "kickoff_et": "2027-01-02T15:00:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Monaco",
+      "away_team": "Nice",
+      "home_position": 5,
+      "away_position": 11,
+      "home_form": [
+        {
+          "date": "2026-12-13",
+          "venue": "A",
+          "opponent": "Rennes",
+          "opponent_position": 6,
+          "score": "2-4",
+          "T": 8.0,
+          "TA": 5.0,
+          "TR": 30.0,
+          "TAR": 11.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
@@ -1494,27 +4690,27 @@
         {
           "date": "2026-12-05",
           "venue": "H",
-          "opponent": "Hull",
-          "opponent_position": 9,
-          "score": "0-2",
-          "T": 24.0,
-          "TA": 8.0,
-          "TR": 6.0,
-          "TAR": 4.0,
+          "opponent": "Angers",
+          "opponent_position": 17,
+          "score": "2-1",
+          "T": 11.0,
+          "TA": 4.0,
+          "TR": 9.0,
+          "TAR": 3.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
         },
         {
-          "date": "2026-12-02",
-          "venue": "H",
-          "opponent": "Brighton",
-          "opponent_position": 3,
-          "score": "0-0",
-          "T": 13.0,
-          "TA": 4.0,
-          "TR": 15.0,
-          "TAR": 3.0,
+          "date": "2026-11-29",
+          "venue": "A",
+          "opponent": "Lyon",
+          "opponent_position": 4,
+          "score": "3-1",
+          "T": 15.0,
+          "TA": 6.0,
+          "TR": 13.0,
+          "TAR": 2.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
@@ -1522,13 +4718,716 @@
         {
           "date": "2026-11-21",
           "venue": "H",
-          "opponent": "Nottingham Forest",
-          "opponent_position": 13,
+          "opponent": "Auxerre",
+          "opponent_position": 16,
+          "score": "1-1",
+          "T": 15.0,
+          "TA": 4.0,
+          "TR": 6.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-12",
+          "venue": "H",
+          "opponent": "Lens",
+          "opponent_position": 10,
+          "score": "1-2",
+          "T": 16.0,
+          "TA": 3.0,
+          "TR": 14.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "A",
+          "opponent": "Marseille",
+          "opponent_position": 2,
+          "score": "0-1",
+          "T": 12.0,
+          "TA": 4.0,
+          "TR": 19.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-28",
+          "venue": "H",
+          "opponent": "Troyes",
+          "opponent_position": 14,
+          "score": "4-1",
+          "T": 17.0,
+          "TA": 7.0,
+          "TR": 12.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-08",
+          "venue": "A",
+          "opponent": "Angers",
+          "opponent_position": 17,
           "score": "2-0",
+          "T": 16.0,
+          "TA": 8.0,
+          "TR": 11.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 12.25,
+        "TA": 4.75,
+        "TR": 14.5,
+        "TAR": 4.5
+      },
+      "away_averages": {
+        "T": 15.25,
+        "TA": 5.5,
+        "TR": 14.0,
+        "TAR": 4.25
+      },
+      "h2h": [
+        {
+          "date": "2025-10-05",
+          "fixture": "Monaco vs Nice",
+          "score": "2-2",
+          "home_team": "Monaco",
+          "away_team": "Nice",
+          "team_a_T": 20.0,
+          "team_a_TA": 6.0,
+          "team_b_T": 9.0,
+          "team_b_TA": 2.0,
+          "same_venue": true
+        },
+        {
+          "date": "2026-02-08",
+          "fixture": "Nice vs Monaco",
+          "score": "0-0",
+          "home_team": "Nice",
+          "away_team": "Monaco",
+          "team_a_T": 10.0,
+          "team_a_TA": 2.0,
+          "team_b_T": 13.0,
+          "team_b_TA": 3.0,
+          "same_venue": false
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 12.25,
+          "TA": 4.75,
+          "TR": 14.5,
+          "TAR": 4.5
+        },
+        "same_venue_h2h": {
+          "T": 20.0,
+          "TA": 6.0
+        },
+        "two_h2h_average": {
+          "T": 15.0,
+          "TA": 4.0
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 15.25,
+          "TA": 5.5,
+          "TR": 14.0,
+          "TAR": 4.25
+        },
+        "same_venue_h2h": {
+          "T": 9.0,
+          "TA": 2.0
+        },
+        "two_h2h_average": {
+          "T": 11.0,
+          "TA": 2.5
+        }
+      },
+      "components": {
+        "T1": 27.5,
+        "TA1": 10.25,
+        "T2": 29.0,
+        "TA2": 8.0,
+        "T3": 26.0,
+        "TA3": 6.5
+      },
+      "forecasts": {
+        "home_shots": 15.75,
+        "away_shots": 11.75,
+        "combined_shots": 27.5,
+        "home_sot": 4.916666666666667,
+        "away_sot": 3.3333333333333335,
+        "combined_sot": 8.25
+      }
+    },
+    {
+      "match_id": "fd-F1-2026-toulouse-angers",
+      "league": "Ligue_1",
+      "league_name": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00:00+00:00",
+      "kickoff_et": "2027-01-02T15:00:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Toulouse",
+      "away_team": "Angers",
+      "home_position": 12,
+      "away_position": 17,
+      "home_form": [
+        {
+          "date": "2026-12-11",
+          "venue": "A",
+          "opponent": "Auxerre",
+          "opponent_position": 16,
+          "score": "1-1",
+          "T": 16.0,
+          "TA": 6.0,
+          "TR": 10.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-29",
+          "venue": "H",
+          "opponent": "Rennes",
+          "opponent_position": 6,
+          "score": "3-2",
+          "T": 9.0,
+          "TA": 4.0,
+          "TR": 22.0,
+          "TAR": 7.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "A",
+          "opponent": "Lens",
+          "opponent_position": 10,
+          "score": "1-1",
+          "T": 9.0,
+          "TA": 5.0,
+          "TR": 22.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-06",
+          "venue": "H",
+          "opponent": "Strasbourg",
+          "opponent_position": 15,
+          "score": "3-1",
+          "T": 10.0,
+          "TA": 5.0,
+          "TR": 9.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-12",
+          "venue": "H",
+          "opponent": "Strasbourg",
+          "opponent_position": 15,
+          "score": "1-0",
+          "T": 2.0,
+          "TA": 2.0,
+          "TR": 15.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "A",
+          "opponent": "Monaco",
+          "opponent_position": 5,
+          "score": "1-2",
+          "T": 9.0,
+          "TA": 3.0,
+          "TR": 11.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-28",
+          "venue": "H",
+          "opponent": "Lens",
+          "opponent_position": 10,
+          "score": "2-5",
+          "T": 11.0,
+          "TA": 4.0,
+          "TR": 22.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-22",
+          "venue": "A",
+          "opponent": "Paris FC",
+          "opponent_position": 3,
+          "score": "0-4",
+          "T": 9.0,
+          "TA": 1.0,
+          "TR": 18.0,
+          "TAR": 9.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 11.0,
+        "TA": 5.0,
+        "TR": 15.75,
+        "TAR": 5.5
+      },
+      "away_averages": {
+        "T": 7.75,
+        "TA": 2.5,
+        "TR": 16.5,
+        "TAR": 6.5
+      },
+      "h2h": [
+        {
+          "date": "2025-11-23",
+          "fixture": "Toulouse vs Angers",
+          "score": "0-1",
+          "home_team": "Toulouse",
+          "away_team": "Angers",
+          "team_a_T": 25.0,
+          "team_a_TA": 6.0,
+          "team_b_T": 6.0,
+          "team_b_TA": 2.0,
+          "same_venue": true
+        },
+        {
+          "date": "2026-02-08",
+          "fixture": "Angers vs Toulouse",
+          "score": "1-0",
+          "home_team": "Angers",
+          "away_team": "Toulouse",
+          "team_a_T": 12.0,
+          "team_a_TA": 5.0,
+          "team_b_T": 12.0,
+          "team_b_TA": 4.0,
+          "same_venue": false
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 11.0,
+          "TA": 5.0,
+          "TR": 15.75,
+          "TAR": 5.5
+        },
+        "same_venue_h2h": {
+          "T": 25.0,
+          "TA": 6.0
+        },
+        "two_h2h_average": {
+          "T": 18.5,
+          "TA": 5.5
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 7.75,
+          "TA": 2.5,
+          "TR": 16.5,
+          "TAR": 6.5
+        },
+        "same_venue_h2h": {
+          "T": 6.0,
+          "TA": 2.0
+        },
+        "two_h2h_average": {
+          "T": 9.0,
+          "TA": 3.0
+        }
+      },
+      "components": {
+        "T1": 18.75,
+        "TA1": 7.5,
+        "T2": 31.0,
+        "TA2": 8.0,
+        "T3": 27.5,
+        "TA3": 8.5
+      },
+      "forecasts": {
+        "home_shots": 18.166666666666668,
+        "away_shots": 7.583333333333333,
+        "combined_shots": 25.75,
+        "home_sot": 5.5,
+        "away_sot": 2.5,
+        "combined_sot": 8.0
+      }
+    },
+    {
+      "match_id": "fd-SP1-2026-villarreal-sevilla",
+      "league": "La_liga",
+      "league_name": "La Liga",
+      "kickoff_utc": "2027-01-03T13:00:00+00:00",
+      "kickoff_et": "2027-01-03T08:00:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Villarreal",
+      "away_team": "Sevilla",
+      "home_position": 7,
+      "away_position": 5,
+      "home_form": [
+        {
+          "date": "2026-12-05",
+          "venue": "H",
+          "opponent": "Real Sociedad",
+          "opponent_position": 8,
+          "score": "3-1",
           "T": 19.0,
           "TA": 7.0,
-          "TR": 18.0,
+          "TR": 12.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-29",
+          "venue": "A",
+          "opponent": "Celta Vigo",
+          "opponent_position": 17,
+          "score": "2-1",
+          "T": 5.0,
+          "TA": 2.0,
+          "TR": 11.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-08",
+          "venue": "H",
+          "opponent": "Getafe",
+          "opponent_position": 16,
+          "score": "2-0",
+          "T": 22.0,
+          "TA": 7.0,
+          "TR": 9.0,
           "TAR": 1.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-10-30",
+          "venue": "H",
+          "opponent": "Espanyol",
+          "opponent_position": 10,
+          "score": "0-1",
+          "T": 14.0,
+          "TA": 4.0,
+          "TR": 5.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-19",
+          "venue": "H",
+          "opponent": "Racing Santander",
+          "opponent_position": 12,
+          "score": "4-0",
+          "T": 23.0,
+          "TA": 10.0,
+          "TR": 11.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "A",
+          "opponent": "Elche",
+          "opponent_position": 19,
+          "score": "0-0",
+          "T": 9.0,
+          "TA": 3.0,
+          "TR": 14.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-07",
+          "venue": "H",
+          "opponent": "Malaga",
+          "opponent_position": 20,
+          "score": "6-1",
+          "T": 17.0,
+          "TA": 9.0,
+          "TR": 9.0,
+          "TAR": 1.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-29",
+          "venue": "A",
+          "opponent": "Real Sociedad",
+          "opponent_position": 8,
+          "score": "4-2",
+          "T": 9.0,
+          "TA": 7.0,
+          "TR": 20.0,
+          "TAR": 9.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 15.0,
+        "TA": 5.0,
+        "TR": 9.25,
+        "TAR": 2.25
+      },
+      "away_averages": {
+        "T": 14.5,
+        "TA": 7.25,
+        "TR": 13.5,
+        "TAR": 3.75
+      },
+      "h2h": [
+        {
+          "date": "2025-09-23",
+          "fixture": "Sevilla vs Villarreal",
+          "score": "1-2",
+          "home_team": "Sevilla",
+          "away_team": "Villarreal",
+          "team_a_T": 12.0,
+          "team_a_TA": 5.0,
+          "team_b_T": 16.0,
+          "team_b_TA": 2.0,
+          "same_venue": false
+        },
+        {
+          "date": "2026-05-13",
+          "fixture": "Villarreal vs Sevilla",
+          "score": "2-3",
+          "home_team": "Villarreal",
+          "away_team": "Sevilla",
+          "team_a_T": 6.0,
+          "team_a_TA": 4.0,
+          "team_b_T": 13.0,
+          "team_b_TA": 5.0,
+          "same_venue": true
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 15.0,
+          "TA": 5.0,
+          "TR": 9.25,
+          "TAR": 2.25
+        },
+        "same_venue_h2h": {
+          "T": 6.0,
+          "TA": 4.0
+        },
+        "two_h2h_average": {
+          "T": 9.0,
+          "TA": 4.5
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 14.5,
+          "TA": 7.25,
+          "TR": 13.5,
+          "TAR": 3.75
+        },
+        "same_venue_h2h": {
+          "T": 13.0,
+          "TA": 5.0
+        },
+        "two_h2h_average": {
+          "T": 14.5,
+          "TA": 3.5
+        }
+      },
+      "components": {
+        "T1": 29.5,
+        "TA1": 12.25,
+        "T2": 19.0,
+        "TA2": 9.0,
+        "T3": 23.5,
+        "TA3": 8.0
+      },
+      "forecasts": {
+        "home_shots": 10.0,
+        "away_shots": 14.0,
+        "combined_shots": 24.0,
+        "home_sot": 4.5,
+        "away_sot": 5.25,
+        "combined_sot": 9.75
+      }
+    },
+    {
+      "match_id": "fd-I1-2026-como-lecce",
+      "league": "Serie_A",
+      "league_name": "Serie A",
+      "kickoff_utc": "2027-01-03T14:00:00+00:00",
+      "kickoff_et": "2027-01-03T09:00:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Como",
+      "away_team": "Lecce",
+      "home_position": 5,
+      "away_position": 16,
+      "home_form": [
+        {
+          "date": "2026-12-12",
+          "venue": "H",
+          "opponent": "Bologna",
+          "opponent_position": 8,
+          "score": "2-1",
+          "T": 15.0,
+          "TA": 5.0,
+          "TR": 12.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "A",
+          "opponent": "Monza",
+          "opponent_position": 12,
+          "score": "0-2",
+          "T": 14.0,
+          "TA": 3.0,
+          "TR": 11.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "H",
+          "opponent": "Cagliari",
+          "opponent_position": 13,
+          "score": "2-0",
+          "T": 10.0,
+          "TA": 6.0,
+          "TR": 6.0,
+          "TAR": 1.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-01",
+          "venue": "H",
+          "opponent": "Venezia",
+          "opponent_position": 19,
+          "score": "1-0",
+          "T": 19.0,
+          "TA": 4.0,
+          "TR": 7.0,
+          "TAR": 1.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-12",
+          "venue": "H",
+          "opponent": "Sassuolo",
+          "opponent_position": 15,
+          "score": "0-1",
+          "T": 15.0,
+          "TA": 3.0,
+          "TR": 11.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "A",
+          "opponent": "Napoli",
+          "opponent_position": 10,
+          "score": "1-0",
+          "T": 5.0,
+          "TA": 3.0,
+          "TR": 24.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-30",
+          "venue": "H",
+          "opponent": "Atalanta",
+          "opponent_position": 9,
+          "score": "1-2",
+          "T": 20.0,
+          "TA": 8.0,
+          "TR": 8.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "A",
+          "opponent": "Lazio",
+          "opponent_position": 1,
+          "score": "0-3",
+          "T": 10.0,
+          "TA": 2.0,
+          "TR": 10.0,
+          "TAR": 6.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
@@ -1536,89 +5435,949 @@
       ],
       "home_averages": {
         "T": 14.5,
-        "TA": 5.0,
-        "TR": 11.75,
-        "TAR": 3.5
+        "TA": 4.5,
+        "TR": 9.0,
+        "TAR": 2.25
       },
       "away_averages": {
-        "T": 19.5,
-        "TA": 6.75,
-        "TR": 11.5,
-        "TAR": 2.75
+        "T": 12.5,
+        "TA": 4.0,
+        "TR": 13.25,
+        "TAR": 4.0
       },
       "h2h": [
         {
-          "date": "2025-08-30",
-          "fixture": "Tottenham vs Bournemouth",
-          "score": "0-1",
-          "home_team": "Tottenham",
-          "away_team": "Bournemouth",
-          "team_a_T": 5.0,
-          "team_a_TA": 1.0,
-          "team_b_T": 20.0,
-          "team_b_TA": 6.0,
-          "same_venue": true
+          "date": "2025-12-27",
+          "fixture": "Lecce vs Como",
+          "score": "0-3",
+          "home_team": "Lecce",
+          "away_team": "Como",
+          "team_a_T": 12.0,
+          "team_a_TA": 6.0,
+          "team_b_T": 11.0,
+          "team_b_TA": 5.0,
+          "same_venue": false
         },
         {
-          "date": "2026-01-07",
-          "fixture": "Bournemouth vs Tottenham",
-          "score": "3-2",
-          "home_team": "Bournemouth",
-          "away_team": "Tottenham",
-          "team_a_T": 16.0,
-          "team_a_TA": 4.0,
-          "team_b_T": 11.0,
-          "team_b_TA": 3.0,
-          "same_venue": false
+          "date": "2026-02-28",
+          "fixture": "Como vs Lecce",
+          "score": "3-1",
+          "home_team": "Como",
+          "away_team": "Lecce",
+          "team_a_T": 12.0,
+          "team_a_TA": 7.0,
+          "team_b_T": 5.0,
+          "team_b_TA": 2.0,
+          "same_venue": true
         }
       ],
       "home_components": {
         "current_form": {
           "T": 14.5,
-          "TA": 5.0,
-          "TR": 11.75,
-          "TAR": 3.5
+          "TA": 4.5,
+          "TR": 9.0,
+          "TAR": 2.25
         },
         "same_venue_h2h": {
-          "T": 5.0,
-          "TA": 1.0
+          "T": 12.0,
+          "TA": 7.0
         },
         "two_h2h_average": {
-          "T": 10.5,
-          "TA": 2.5
+          "T": 12.0,
+          "TA": 6.5
         }
       },
       "away_components": {
         "current_form": {
-          "T": 19.5,
-          "TA": 6.75,
-          "TR": 11.5,
-          "TAR": 2.75
+          "T": 12.5,
+          "TA": 4.0,
+          "TR": 13.25,
+          "TAR": 4.0
+        },
+        "same_venue_h2h": {
+          "T": 5.0,
+          "TA": 2.0
+        },
+        "two_h2h_average": {
+          "T": 8.0,
+          "TA": 3.5
+        }
+      },
+      "components": {
+        "T1": 27.0,
+        "TA1": 8.5,
+        "T2": 17.0,
+        "TA2": 9.0,
+        "T3": 20.0,
+        "TA3": 10.0
+      },
+      "forecasts": {
+        "home_shots": 12.833333333333334,
+        "away_shots": 8.5,
+        "combined_shots": 21.333333333333332,
+        "home_sot": 6.0,
+        "away_sot": 3.1666666666666665,
+        "combined_sot": 9.166666666666666
+      }
+    },
+    {
+      "match_id": "fd-I1-2026-udinese-atalanta",
+      "league": "Serie_A",
+      "league_name": "Serie A",
+      "kickoff_utc": "2027-01-03T14:00:00+00:00",
+      "kickoff_et": "2027-01-03T09:00:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Udinese",
+      "away_team": "Atalanta",
+      "home_position": 18,
+      "away_position": 9,
+      "home_form": [
+        {
+          "date": "2026-12-20",
+          "venue": "A",
+          "opponent": "Genoa",
+          "opponent_position": 14,
+          "score": "2-0",
+          "T": 13.0,
+          "TA": 8.0,
+          "TR": 9.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "H",
+          "opponent": "Frosinone",
+          "opponent_position": 7,
+          "score": "2-3",
+          "T": 19.0,
+          "TA": 5.0,
+          "TR": 19.0,
+          "TAR": 11.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-29",
+          "venue": "H",
+          "opponent": "Fiorentina",
+          "opponent_position": 17,
+          "score": "1-0",
+          "T": 14.0,
+          "TA": 4.0,
+          "TR": 7.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-22",
+          "venue": "A",
+          "opponent": "Bologna",
+          "opponent_position": 8,
+          "score": "1-1",
+          "T": 11.0,
+          "TA": 3.0,
+          "TR": 18.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-20",
+          "venue": "H",
+          "opponent": "Napoli",
+          "opponent_position": 10,
+          "score": "2-2",
+          "T": 11.0,
+          "TA": 4.0,
+          "TR": 18.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-14",
+          "venue": "H",
+          "opponent": "Genoa",
+          "opponent_position": 14,
+          "score": "3-0",
+          "T": 20.0,
+          "TA": 8.0,
+          "TR": 12.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-30",
+          "venue": "A",
+          "opponent": "Lecce",
+          "opponent_position": 16,
+          "score": "2-1",
+          "T": 8.0,
+          "TA": 4.0,
+          "TR": 20.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-08",
+          "venue": "A",
+          "opponent": "Monza",
+          "opponent_position": 12,
+          "score": "1-0",
+          "T": 13.0,
+          "TA": 7.0,
+          "TR": 22.0,
+          "TAR": 7.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 14.25,
+        "TA": 5.0,
+        "TR": 13.25,
+        "TAR": 5.0
+      },
+      "away_averages": {
+        "T": 13.0,
+        "TA": 5.75,
+        "TR": 18.0,
+        "TAR": 5.75
+      },
+      "h2h": [
+        {
+          "date": "2025-11-01",
+          "fixture": "Udinese vs Atalanta",
+          "score": "1-0",
+          "home_team": "Udinese",
+          "away_team": "Atalanta",
+          "team_a_T": 11.0,
+          "team_a_TA": 5.0,
+          "team_b_T": 5.0,
+          "team_b_TA": 0.0,
+          "same_venue": true
+        },
+        {
+          "date": "2026-03-07",
+          "fixture": "Atalanta vs Udinese",
+          "score": "2-2",
+          "home_team": "Atalanta",
+          "away_team": "Udinese",
+          "team_a_T": 8.0,
+          "team_a_TA": 2.0,
+          "team_b_T": 22.0,
+          "team_b_TA": 4.0,
+          "same_venue": false
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 14.25,
+          "TA": 5.0,
+          "TR": 13.25,
+          "TAR": 5.0
+        },
+        "same_venue_h2h": {
+          "T": 11.0,
+          "TA": 5.0
+        },
+        "two_h2h_average": {
+          "T": 9.5,
+          "TA": 3.5
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 13.0,
+          "TA": 5.75,
+          "TR": 18.0,
+          "TAR": 5.75
+        },
+        "same_venue_h2h": {
+          "T": 5.0,
+          "TA": 0.0
+        },
+        "two_h2h_average": {
+          "T": 13.5,
+          "TA": 2.0
+        }
+      },
+      "components": {
+        "T1": 27.25,
+        "TA1": 10.75,
+        "T2": 16.0,
+        "TA2": 5.0,
+        "T3": 23.0,
+        "TA3": 5.5
+      },
+      "forecasts": {
+        "home_shots": 11.583333333333334,
+        "away_shots": 10.5,
+        "combined_shots": 22.083333333333332,
+        "home_sot": 4.5,
+        "away_sot": 2.5833333333333335,
+        "combined_sot": 7.083333333333333
+      }
+    },
+    {
+      "match_id": "fd-F1-2026-lille-strasbourg",
+      "league": "Ligue_1",
+      "league_name": "Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15:00+00:00",
+      "kickoff_et": "2027-01-03T11:15:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Lille",
+      "away_team": "Strasbourg",
+      "home_position": 7,
+      "away_position": 15,
+      "home_form": [
+        {
+          "date": "2026-12-05",
+          "venue": "H",
+          "opponent": "Auxerre",
+          "opponent_position": 16,
+          "score": "1-1",
+          "T": 32.0,
+          "TA": 5.0,
+          "TR": 8.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-28",
+          "venue": "A",
+          "opponent": "Le Mans",
+          "opponent_position": 13,
+          "score": "1-2",
+          "T": 10.0,
+          "TA": 3.0,
+          "TR": 15.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "H",
+          "opponent": "Lyon",
+          "opponent_position": 4,
+          "score": "0-1",
+          "T": 14.0,
+          "TA": 5.0,
+          "TR": 9.0,
+          "TAR": 6.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-08",
+          "venue": "A",
+          "opponent": "Rennes",
+          "opponent_position": 6,
+          "score": "2-1",
+          "T": 8.0,
+          "TA": 3.0,
+          "TR": 15.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-12",
+          "venue": "A",
+          "opponent": "Angers",
+          "opponent_position": 17,
+          "score": "0-1",
+          "T": 15.0,
+          "TA": 5.0,
+          "TR": 2.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "H",
+          "opponent": "Lorient",
+          "opponent_position": 8,
+          "score": "0-2",
+          "T": 20.0,
+          "TA": 5.0,
+          "TR": 10.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "H",
+          "opponent": "Brest",
+          "opponent_position": 9,
+          "score": "0-1",
+          "T": 15.0,
+          "TA": 5.0,
+          "TR": 16.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-06",
+          "venue": "A",
+          "opponent": "Toulouse",
+          "opponent_position": 12,
+          "score": "1-3",
+          "T": 9.0,
+          "TA": 4.0,
+          "TR": 10.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 16.0,
+        "TA": 4.0,
+        "TR": 11.75,
+        "TAR": 4.0
+      },
+      "away_averages": {
+        "T": 14.75,
+        "TA": 4.75,
+        "TR": 9.5,
+        "TAR": 3.5
+      },
+      "h2h": [
+        {
+          "date": "2025-11-09",
+          "fixture": "Strasbourg vs Lille",
+          "score": "2-0",
+          "home_team": "Strasbourg",
+          "away_team": "Lille",
+          "team_a_T": 7.0,
+          "team_a_TA": 4.0,
+          "team_b_T": 5.0,
+          "team_b_TA": 2.0,
+          "same_venue": false
+        },
+        {
+          "date": "2026-01-25",
+          "fixture": "Lille vs Strasbourg",
+          "score": "1-4",
+          "home_team": "Lille",
+          "away_team": "Strasbourg",
+          "team_a_T": 20.0,
+          "team_a_TA": 6.0,
+          "team_b_T": 15.0,
+          "team_b_TA": 6.0,
+          "same_venue": true
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 16.0,
+          "TA": 4.0,
+          "TR": 11.75,
+          "TAR": 4.0
         },
         "same_venue_h2h": {
           "T": 20.0,
           "TA": 6.0
         },
         "two_h2h_average": {
-          "T": 15.5,
-          "TA": 4.5
+          "T": 13.5,
+          "TA": 5.0
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 14.75,
+          "TA": 4.75,
+          "TR": 9.5,
+          "TAR": 3.5
+        },
+        "same_venue_h2h": {
+          "T": 15.0,
+          "TA": 6.0
+        },
+        "two_h2h_average": {
+          "T": 10.0,
+          "TA": 4.0
         }
       },
       "components": {
-        "T1": 34.0,
-        "TA1": 11.75,
-        "T2": 25.0,
-        "TA2": 7.0,
-        "T3": 26.0,
+        "T1": 30.75,
+        "TA1": 8.75,
+        "T2": 35.0,
+        "TA2": 12.0,
+        "T3": 23.5,
+        "TA3": 9.0
+      },
+      "forecasts": {
+        "home_shots": 16.5,
+        "away_shots": 13.25,
+        "combined_shots": 29.75,
+        "home_sot": 5.0,
+        "away_sot": 4.916666666666667,
+        "combined_sot": 9.916666666666666
+      }
+    },
+    {
+      "match_id": "fd-F1-2026-parisfc-lehavre",
+      "league": "Ligue_1",
+      "league_name": "Ligue 1",
+      "kickoff_utc": "2027-01-03T16:15:00+00:00",
+      "kickoff_et": "2027-01-03T11:15:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Paris FC",
+      "away_team": "Le Havre",
+      "home_position": 3,
+      "away_position": 18,
+      "home_form": [
+        {
+          "date": "2026-12-05",
+          "venue": "H",
+          "opponent": "Le Mans",
+          "opponent_position": 13,
+          "score": "0-0",
+          "T": 18.0,
+          "TA": 9.0,
+          "TR": 2.0,
+          "TAR": 0.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-27",
+          "venue": "A",
+          "opponent": "Brest",
+          "opponent_position": 9,
+          "score": "0-1",
+          "T": 18.0,
+          "TA": 8.0,
+          "TR": 17.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-22",
+          "venue": "H",
+          "opponent": "Angers",
+          "opponent_position": 17,
+          "score": "4-0",
+          "T": 18.0,
+          "TA": 9.0,
+          "TR": 9.0,
+          "TAR": 1.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-07",
+          "venue": "A",
+          "opponent": "Auxerre",
+          "opponent_position": 16,
+          "score": "1-0",
+          "T": 10.0,
+          "TA": 3.0,
+          "TR": 7.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-12",
+          "venue": "H",
+          "opponent": "Le Mans",
+          "opponent_position": 13,
+          "score": "2-0",
+          "T": 10.0,
+          "TA": 5.0,
+          "TR": 14.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "A",
+          "opponent": "Lens",
+          "opponent_position": 10,
+          "score": "1-0",
+          "T": 9.0,
+          "TA": 3.0,
+          "TR": 25.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-08",
+          "venue": "H",
+          "opponent": "Lorient",
+          "opponent_position": 8,
+          "score": "0-2",
+          "T": 21.0,
+          "TA": 5.0,
+          "TR": 7.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "A",
+          "opponent": "Marseille",
+          "opponent_position": 2,
+          "score": "3-4",
+          "T": 22.0,
+          "TA": 7.0,
+          "TR": 11.0,
+          "TAR": 5.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 16.0,
+        "TA": 7.25,
+        "TR": 8.75,
+        "TAR": 1.5
+      },
+      "away_averages": {
+        "T": 15.5,
+        "TA": 5.0,
+        "TR": 14.25,
+        "TAR": 4.0
+      },
+      "h2h": [
+        {
+          "date": "2025-12-07",
+          "fixture": "Le Havre vs Paris FC",
+          "score": "0-0",
+          "home_team": "Le Havre",
+          "away_team": "Paris FC",
+          "team_a_T": 13.0,
+          "team_a_TA": 2.0,
+          "team_b_T": 13.0,
+          "team_b_TA": 2.0,
+          "same_venue": false
+        },
+        {
+          "date": "2026-03-22",
+          "fixture": "Paris FC vs Le Havre",
+          "score": "3-2",
+          "home_team": "Paris FC",
+          "away_team": "Le Havre",
+          "team_a_T": 15.0,
+          "team_a_TA": 4.0,
+          "team_b_T": 20.0,
+          "team_b_TA": 6.0,
+          "same_venue": true
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 16.0,
+          "TA": 7.25,
+          "TR": 8.75,
+          "TAR": 1.5
+        },
+        "same_venue_h2h": {
+          "T": 15.0,
+          "TA": 4.0
+        },
+        "two_h2h_average": {
+          "T": 14.0,
+          "TA": 3.0
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 15.5,
+          "TA": 5.0,
+          "TR": 14.25,
+          "TAR": 4.0
+        },
+        "same_venue_h2h": {
+          "T": 20.0,
+          "TA": 6.0
+        },
+        "two_h2h_average": {
+          "T": 16.5,
+          "TA": 4.0
+        }
+      },
+      "components": {
+        "T1": 31.5,
+        "TA1": 12.25,
+        "T2": 35.0,
+        "TA2": 10.0,
+        "T3": 30.5,
         "TA3": 7.0
       },
       "forecasts": {
-        "home_shots": 10.0,
-        "away_shots": 18.333333333333332,
-        "combined_shots": 28.333333333333332,
-        "home_sot": 2.8333333333333335,
-        "away_sot": 5.75,
-        "combined_sot": 8.583333333333334
+        "home_shots": 15.0,
+        "away_shots": 17.333333333333332,
+        "combined_shots": 32.333333333333336,
+        "home_sot": 4.75,
+        "away_sot": 5.0,
+        "combined_sot": 9.75
+      }
+    },
+    {
+      "match_id": "fd-I1-2026-parma-napoli",
+      "league": "Serie_A",
+      "league_name": "Serie A",
+      "kickoff_utc": "2027-01-03T17:00:00+00:00",
+      "kickoff_et": "2027-01-03T12:00:00-05:00",
+      "data_cutoff_et": "2026-12-28T08:53:16.537430-05:00",
+      "previous_season_label": "2025-26",
+      "home_team": "Parma Calcio 1913",
+      "away_team": "Napoli",
+      "home_position": 20,
+      "away_position": 10,
+      "home_form": [
+        {
+          "date": "2026-12-19",
+          "venue": "A",
+          "opponent": "Sassuolo",
+          "opponent_position": 15,
+          "score": "1-4",
+          "T": 9.0,
+          "TA": 2.0,
+          "TR": 24.0,
+          "TAR": 8.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-13",
+          "venue": "H",
+          "opponent": "Fiorentina",
+          "opponent_position": 17,
+          "score": "1-0",
+          "T": 13.0,
+          "TA": 2.0,
+          "TR": 21.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-28",
+          "venue": "A",
+          "opponent": "Frosinone",
+          "opponent_position": 7,
+          "score": "0-3",
+          "T": 14.0,
+          "TA": 4.0,
+          "TR": 22.0,
+          "TAR": 10.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "H",
+          "opponent": "Roma",
+          "opponent_position": 4,
+          "score": "1-5",
+          "T": 17.0,
+          "TA": 6.0,
+          "TR": 19.0,
+          "TAR": 9.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "away_form": [
+        {
+          "date": "2026-12-20",
+          "venue": "A",
+          "opponent": "Atalanta",
+          "opponent_position": 9,
+          "score": "2-2",
+          "T": 18.0,
+          "TA": 5.0,
+          "TR": 11.0,
+          "TAR": 4.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "H",
+          "opponent": "Lecce",
+          "opponent_position": 16,
+          "score": "0-1",
+          "T": 24.0,
+          "TA": 4.0,
+          "TR": 5.0,
+          "TAR": 3.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-29",
+          "venue": "A",
+          "opponent": "Sassuolo",
+          "opponent_position": 15,
+          "score": "0-0",
+          "T": 21.0,
+          "TA": 8.0,
+          "TR": 11.0,
+          "TAR": 1.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "H",
+          "opponent": "Torino",
+          "opponent_position": 11,
+          "score": "1-0",
+          "T": 22.0,
+          "TA": 10.0,
+          "TR": 12.0,
+          "TAR": 2.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        }
+      ],
+      "home_averages": {
+        "T": 13.25,
+        "TA": 3.5,
+        "TR": 21.5,
+        "TAR": 7.5
+      },
+      "away_averages": {
+        "T": 21.25,
+        "TA": 6.75,
+        "TR": 9.75,
+        "TAR": 2.5
+      },
+      "h2h": [
+        {
+          "date": "2026-01-14",
+          "fixture": "Napoli vs Parma Calcio 1913",
+          "score": "0-0",
+          "home_team": "Napoli",
+          "away_team": "Parma Calcio 1913",
+          "team_a_T": 4.0,
+          "team_a_TA": 1.0,
+          "team_b_T": 16.0,
+          "team_b_TA": 4.0,
+          "same_venue": false
+        },
+        {
+          "date": "2026-04-12",
+          "fixture": "Parma Calcio 1913 vs Napoli",
+          "score": "1-1",
+          "home_team": "Parma Calcio 1913",
+          "away_team": "Napoli",
+          "team_a_T": 3.0,
+          "team_a_TA": 2.0,
+          "team_b_T": 20.0,
+          "team_b_TA": 6.0,
+          "same_venue": true
+        }
+      ],
+      "home_components": {
+        "current_form": {
+          "T": 13.25,
+          "TA": 3.5,
+          "TR": 21.5,
+          "TAR": 7.5
+        },
+        "same_venue_h2h": {
+          "T": 3.0,
+          "TA": 2.0
+        },
+        "two_h2h_average": {
+          "T": 3.5,
+          "TA": 1.5
+        }
+      },
+      "away_components": {
+        "current_form": {
+          "T": 21.25,
+          "TA": 6.75,
+          "TR": 9.75,
+          "TAR": 2.5
+        },
+        "same_venue_h2h": {
+          "T": 20.0,
+          "TA": 6.0
+        },
+        "two_h2h_average": {
+          "T": 18.0,
+          "TA": 5.0
+        }
+      },
+      "components": {
+        "T1": 34.5,
+        "TA1": 10.25,
+        "T2": 23.0,
+        "TA2": 8.0,
+        "T3": 21.5,
+        "TA3": 6.5
+      },
+      "forecasts": {
+        "home_shots": 6.583333333333333,
+        "away_shots": 19.75,
+        "combined_shots": 26.333333333333332,
+        "home_sot": 2.3333333333333335,
+        "away_sot": 5.916666666666667,
+        "combined_sot": 8.25
       }
     }
   ]
