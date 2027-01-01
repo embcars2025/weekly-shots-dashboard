@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T22:33:57.369122+00:00",
+  "generated_at_utc": "2027-01-01T22:58:59.577027+00:00",
   "player_stats": {
     "season": "2026-27",
     "data_cutoff_et": "2026-11-01T00:34:30.561168-04:00",
@@ -534,98 +534,6 @@
             "player": "Tom Cairney",
             "shots": 1,
             "sot": 1
-          }
-        ]
-      },
-      {
-        "league": "EPL",
-        "team_id": "86",
-        "team": "Newcastle United",
-        "matches_counted": 6,
-        "players": [
-          {
-            "player_id": "13456",
-            "player": "Amar Dedic",
-            "shots": 3,
-            "sot": 0
-          },
-          {
-            "player_id": "9524",
-            "player": "Anthony Elanga",
-            "shots": 2,
-            "sot": 1
-          },
-          {
-            "player_id": "13427",
-            "player": "Bazoumana Touré",
-            "shots": 3,
-            "sot": 2
-          },
-          {
-            "player_id": "6681",
-            "player": "Harvey Barnes",
-            "shots": 13,
-            "sot": 5
-          },
-          {
-            "player_id": "6063",
-            "player": "Jacob Murphy",
-            "shots": 4,
-            "sot": 0
-          },
-          {
-            "player_id": "8941",
-            "player": "Jacob Ramsey",
-            "shots": 1,
-            "sot": 1
-          },
-          {
-            "player_id": "6630",
-            "player": "Joe Willock",
-            "shots": 15,
-            "sot": 2
-          },
-          {
-            "player_id": "10216",
-            "player": "Lewis Hall",
-            "shots": 6,
-            "sot": 3
-          },
-          {
-            "player_id": "13051",
-            "player": "Matias Fernandez-Pardo",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "8117",
-            "player": "Nick Woltemade",
-            "shots": 1,
-            "sot": 0
-          },
-          {
-            "player_id": "9802",
-            "player": "Nico González",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "8635",
-            "player": "Sven Botman",
-            "shots": 5,
-            "sot": 3
-          },
-          {
-            "player_id": "9556",
-            "player": "William Osula",
-            "shots": 2,
-            "sot": 0
-          },
-          {
-            "player_id": "5786",
-            "player": "Yoane Wissa",
-            "shots": 14,
-            "sot": 3
           }
         ]
       },
@@ -4099,442 +4007,12 @@
   },
   "fixtures": [
     {
-      "match_id": "fd-E0-2026-crystalpalace-bournemouth",
-      "league": "EPL",
-      "league_name": "Premier League",
-      "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "kickoff_et": "2026-12-30T14:30:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
-      "previous_season_label": "2025-26",
-      "home_team": "Crystal Palace",
-      "away_team": "Bournemouth",
-      "home_position": 19,
-      "away_position": 12,
-      "home_form": [
-        {
-          "date": "2026-12-20",
-          "venue": "A",
-          "opponent": "Sunderland",
-          "opponent_position": 15,
-          "score": "2-2",
-          "T": 7.0,
-          "TA": 4.0,
-          "TR": 16.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "A",
-          "opponent": "Aston Villa",
-          "opponent_position": 5,
-          "score": "3-3",
-          "T": 5.0,
-          "TA": 4.0,
-          "TR": 22.0,
-          "TAR": 7.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-29",
-          "venue": "H",
-          "opponent": "Hull",
-          "opponent_position": 9,
-          "score": "2-3",
-          "T": 9.0,
-          "TA": 4.0,
-          "TR": 11.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-21",
-          "venue": "A",
-          "opponent": "Coventry",
-          "opponent_position": 16,
-          "score": "2-3",
-          "T": 14.0,
-          "TA": 5.0,
-          "TR": 11.0,
-          "TAR": 7.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "away_form": [
-        {
-          "date": "2026-12-26",
-          "venue": "A",
-          "opponent": "Tottenham",
-          "opponent_position": 11,
-          "score": "0-1",
-          "T": 11.0,
-          "TA": 3.0,
-          "TR": 14.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-19",
-          "venue": "H",
-          "opponent": "Coventry",
-          "opponent_position": 16,
-          "score": "1-1",
-          "T": 22.0,
-          "TA": 8.0,
-          "TR": 7.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "H",
-          "opponent": "Hull",
-          "opponent_position": 9,
-          "score": "0-2",
-          "T": 24.0,
-          "TA": 8.0,
-          "TR": 6.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-02",
-          "venue": "H",
-          "opponent": "Brighton",
-          "opponent_position": 3,
-          "score": "0-0",
-          "T": 13.0,
-          "TA": 4.0,
-          "TR": 15.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "home_averages": {
-        "T": 8.75,
-        "TA": 4.25,
-        "TR": 15.0,
-        "TAR": 6.0
-      },
-      "away_averages": {
-        "T": 17.5,
-        "TA": 5.75,
-        "TR": 10.5,
-        "TAR": 3.5
-      },
-      "h2h": [
-        {
-          "date": "2025-10-18",
-          "fixture": "Crystal Palace vs Bournemouth",
-          "score": "3-3",
-          "home_team": "Crystal Palace",
-          "away_team": "Bournemouth",
-          "team_a_T": 20.0,
-          "team_a_TA": 7.0,
-          "team_b_T": 8.0,
-          "team_b_TA": 5.0,
-          "same_venue": true
-        },
-        {
-          "date": "2026-05-03",
-          "fixture": "Bournemouth vs Crystal Palace",
-          "score": "3-0",
-          "home_team": "Bournemouth",
-          "away_team": "Crystal Palace",
-          "team_a_T": 7.0,
-          "team_a_TA": 1.0,
-          "team_b_T": 16.0,
-          "team_b_TA": 5.0,
-          "same_venue": false
-        }
-      ],
-      "home_components": {
-        "current_form": {
-          "T": 8.75,
-          "TA": 4.25,
-          "TR": 15.0,
-          "TAR": 6.0
-        },
-        "same_venue_h2h": {
-          "T": 20.0,
-          "TA": 7.0
-        },
-        "two_h2h_average": {
-          "T": 13.5,
-          "TA": 4.0
-        }
-      },
-      "away_components": {
-        "current_form": {
-          "T": 17.5,
-          "TA": 5.75,
-          "TR": 10.5,
-          "TAR": 3.5
-        },
-        "same_venue_h2h": {
-          "T": 8.0,
-          "TA": 5.0
-        },
-        "two_h2h_average": {
-          "T": 12.0,
-          "TA": 5.0
-        }
-      },
-      "components": {
-        "T1": 26.25,
-        "TA1": 10.0,
-        "T2": 28.0,
-        "TA2": 12.0,
-        "T3": 25.5,
-        "TA3": 9.0
-      },
-      "forecasts": {
-        "home_shots": 14.083333333333334,
-        "away_shots": 12.5,
-        "combined_shots": 26.583333333333332,
-        "home_sot": 5.083333333333333,
-        "away_sot": 5.25,
-        "combined_sot": 10.333333333333334
-      }
-    },
-    {
-      "match_id": "fd-E0-2026-newcastle-nottmforest",
-      "league": "EPL",
-      "league_name": "Premier League",
-      "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "kickoff_et": "2026-12-30T14:30:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
-      "previous_season_label": "2025-26",
-      "home_team": "Newcastle United",
-      "away_team": "Nottingham Forest",
-      "home_position": 10,
-      "away_position": 13,
-      "home_form": [
-        {
-          "date": "2026-12-12",
-          "venue": "A",
-          "opponent": "Ipswich",
-          "opponent_position": 20,
-          "score": "3-0",
-          "T": 12.0,
-          "TA": 3.0,
-          "TR": 13.0,
-          "TAR": 2.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-29",
-          "venue": "A",
-          "opponent": "Brighton",
-          "opponent_position": 3,
-          "score": "1-0",
-          "T": 6.0,
-          "TA": 2.0,
-          "TR": 26.0,
-          "TAR": 8.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-07",
-          "venue": "A",
-          "opponent": "Fulham",
-          "opponent_position": 18,
-          "score": "1-1",
-          "T": 9.0,
-          "TA": 5.0,
-          "TR": 11.0,
-          "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-10-25",
-          "venue": "A",
-          "opponent": "Crystal Palace",
-          "opponent_position": 19,
-          "score": "2-0",
-          "T": 10.0,
-          "TA": 2.0,
-          "TR": 17.0,
-          "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "away_form": [
-        {
-          "date": "2026-12-20",
-          "venue": "H",
-          "opponent": "Everton",
-          "opponent_position": 14,
-          "score": "2-1",
-          "T": 18.0,
-          "TA": 5.0,
-          "TR": 8.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-13",
-          "venue": "A",
-          "opponent": "Sunderland",
-          "opponent_position": 15,
-          "score": "2-2",
-          "T": 13.0,
-          "TA": 5.0,
-          "TR": 13.0,
-          "TAR": 3.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "H",
-          "opponent": "Brighton",
-          "opponent_position": 3,
-          "score": "0-0",
-          "T": 14.0,
-          "TA": 2.0,
-          "TR": 16.0,
-          "TAR": 1.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-02",
-          "venue": "A",
-          "opponent": "Hull",
-          "opponent_position": 9,
-          "score": "1-1",
-          "T": 12.0,
-          "TA": 4.0,
-          "TR": 17.0,
-          "TAR": 6.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        }
-      ],
-      "home_averages": {
-        "T": 9.25,
-        "TA": 3.0,
-        "TR": 16.75,
-        "TAR": 4.75
-      },
-      "away_averages": {
-        "T": 14.25,
-        "TA": 4.0,
-        "TR": 13.5,
-        "TAR": 3.25
-      },
-      "h2h": [
-        {
-          "date": "2025-10-05",
-          "fixture": "Newcastle United vs Nottingham Forest",
-          "score": "2-0",
-          "home_team": "Newcastle United",
-          "away_team": "Nottingham Forest",
-          "team_a_T": 18.0,
-          "team_a_TA": 9.0,
-          "team_b_T": 5.0,
-          "team_b_TA": 4.0,
-          "same_venue": true
-        },
-        {
-          "date": "2026-05-10",
-          "fixture": "Nottingham Forest vs Newcastle United",
-          "score": "1-1",
-          "home_team": "Nottingham Forest",
-          "away_team": "Newcastle United",
-          "team_a_T": 16.0,
-          "team_a_TA": 6.0,
-          "team_b_T": 17.0,
-          "team_b_TA": 6.0,
-          "same_venue": false
-        }
-      ],
-      "home_components": {
-        "current_form": {
-          "T": 9.25,
-          "TA": 3.0,
-          "TR": 16.75,
-          "TAR": 4.75
-        },
-        "same_venue_h2h": {
-          "T": 18.0,
-          "TA": 9.0
-        },
-        "two_h2h_average": {
-          "T": 17.0,
-          "TA": 7.5
-        }
-      },
-      "away_components": {
-        "current_form": {
-          "T": 14.25,
-          "TA": 4.0,
-          "TR": 13.5,
-          "TAR": 3.25
-        },
-        "same_venue_h2h": {
-          "T": 5.0,
-          "TA": 4.0
-        },
-        "two_h2h_average": {
-          "T": 11.0,
-          "TA": 5.0
-        }
-      },
-      "components": {
-        "T1": 23.5,
-        "TA1": 7.0,
-        "T2": 23.0,
-        "TA2": 13.0,
-        "T3": 28.0,
-        "TA3": 12.5
-      },
-      "forecasts": {
-        "home_shots": 14.75,
-        "away_shots": 10.083333333333334,
-        "combined_shots": 24.833333333333332,
-        "home_sot": 6.5,
-        "away_sot": 4.333333333333333,
-        "combined_sot": 10.833333333333334
-      }
-    },
-    {
       "match_id": "fd-I1-2026-cagliari-genoa",
       "league": "Serie_A",
       "league_name": "Serie A",
       "kickoff_utc": "2027-01-02T11:30:00+00:00",
       "kickoff_et": "2027-01-02T06:30:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Cagliari",
       "away_team": "Genoa",
@@ -4749,7 +4227,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2027-01-02T14:00:00+00:00",
       "kickoff_et": "2027-01-02T09:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Fiorentina",
       "away_team": "Lazio",
@@ -4964,11 +4442,11 @@
       "league_name": "Premier League",
       "kickoff_utc": "2027-01-02T15:00:00+00:00",
       "kickoff_et": "2027-01-02T10:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Brentford",
       "away_team": "Crystal Palace",
-      "home_position": 7,
+      "home_position": 6,
       "away_position": 19,
       "home_form": [
         {
@@ -5017,7 +4495,7 @@
           "date": "2026-10-25",
           "venue": "A",
           "opponent": "Hull",
-          "opponent_position": 9,
+          "opponent_position": 11,
           "score": "1-1",
           "T": 14.0,
           "TA": 6.0,
@@ -5030,10 +4508,24 @@
       ],
       "away_form": [
         {
+          "date": "2026-12-30",
+          "venue": "H",
+          "opponent": "Bournemouth",
+          "opponent_position": 10,
+          "score": "0-2",
+          "T": 8.0,
+          "TA": 1.0,
+          "TR": 20.0,
+          "TAR": 6.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
+        {
           "date": "2026-12-20",
           "venue": "A",
           "opponent": "Sunderland",
-          "opponent_position": 15,
+          "opponent_position": 16,
           "score": "2-2",
           "T": 7.0,
           "TA": 4.0,
@@ -5047,7 +4539,7 @@
           "date": "2026-12-05",
           "venue": "A",
           "opponent": "Aston Villa",
-          "opponent_position": 5,
+          "opponent_position": 8,
           "score": "3-3",
           "T": 5.0,
           "TA": 4.0,
@@ -5061,26 +4553,12 @@
           "date": "2026-11-29",
           "venue": "H",
           "opponent": "Hull",
-          "opponent_position": 9,
+          "opponent_position": 11,
           "score": "2-3",
           "T": 9.0,
           "TA": 4.0,
           "TR": 11.0,
           "TAR": 5.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-11-21",
-          "venue": "A",
-          "opponent": "Coventry",
-          "opponent_position": 16,
-          "score": "2-3",
-          "T": 14.0,
-          "TA": 5.0,
-          "TR": 11.0,
-          "TAR": 7.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
@@ -5093,10 +4571,10 @@
         "TAR": 2.75
       },
       "away_averages": {
-        "T": 8.75,
-        "TA": 4.25,
-        "TR": 15.0,
-        "TAR": 6.0
+        "T": 7.25,
+        "TA": 3.25,
+        "TR": 17.25,
+        "TAR": 5.75
       },
       "h2h": [
         {
@@ -5142,10 +4620,10 @@
       },
       "away_components": {
         "current_form": {
-          "T": 8.75,
-          "TA": 4.25,
-          "TR": 15.0,
-          "TAR": 6.0
+          "T": 7.25,
+          "TA": 3.25,
+          "TR": 17.25,
+          "TAR": 5.75
         },
         "same_venue_h2h": {
           "T": 16.0,
@@ -5157,8 +4635,8 @@
         }
       },
       "components": {
-        "T1": 20.5,
-        "TA1": 7.25,
+        "T1": 19.0,
+        "TA1": 6.25,
         "T2": 30.0,
         "TA2": 8.0,
         "T3": 22.5,
@@ -5166,11 +4644,11 @@
       },
       "forecasts": {
         "home_shots": 11.916666666666666,
-        "away_shots": 12.416666666666666,
-        "combined_shots": 24.333333333333332,
+        "away_shots": 11.916666666666666,
+        "combined_shots": 23.833333333333332,
         "home_sot": 2.8333333333333335,
-        "away_sot": 4.25,
-        "combined_sot": 7.083333333333333
+        "away_sot": 3.9166666666666665,
+        "combined_sot": 6.75
       }
     },
     {
@@ -5179,7 +4657,7 @@
       "league_name": "Premier League",
       "kickoff_utc": "2027-01-02T15:00:00+00:00",
       "kickoff_et": "2027-01-02T10:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Nottingham Forest",
       "away_team": "Fulham",
@@ -5204,7 +4682,7 @@
           "date": "2026-12-13",
           "venue": "A",
           "opponent": "Sunderland",
-          "opponent_position": 15,
+          "opponent_position": 16,
           "score": "2-2",
           "T": 13.0,
           "TA": 5.0,
@@ -5232,7 +4710,7 @@
           "date": "2026-12-02",
           "venue": "A",
           "opponent": "Hull",
-          "opponent_position": 9,
+          "opponent_position": 11,
           "score": "1-1",
           "T": 12.0,
           "TA": 4.0,
@@ -5262,7 +4740,7 @@
           "date": "2026-12-12",
           "venue": "H",
           "opponent": "Brentford",
-          "opponent_position": 7,
+          "opponent_position": 6,
           "score": "0-2",
           "T": 22.0,
           "TA": 7.0,
@@ -5290,7 +4768,7 @@
           "date": "2026-12-03",
           "venue": "A",
           "opponent": "Tottenham",
-          "opponent_position": 11,
+          "opponent_position": 12,
           "score": "1-1",
           "T": 9.0,
           "TA": 2.0,
@@ -5394,7 +4872,7 @@
       "league_name": "La Liga",
       "kickoff_utc": "2027-01-02T15:15:00+00:00",
       "kickoff_et": "2027-01-02T10:15:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Levante",
       "away_team": "Valencia",
@@ -5609,7 +5087,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2027-01-02T16:00:00+00:00",
       "kickoff_et": "2027-01-02T11:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Brest",
       "away_team": "Marseille",
@@ -5824,18 +5302,32 @@
       "league_name": "Premier League",
       "kickoff_utc": "2027-01-02T17:30:00+00:00",
       "kickoff_et": "2027-01-02T12:30:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Bournemouth",
       "away_team": "Aston Villa",
-      "home_position": 12,
-      "away_position": 5,
+      "home_position": 10,
+      "away_position": 8,
       "home_form": [
+        {
+          "date": "2026-12-30",
+          "venue": "A",
+          "opponent": "Crystal Palace",
+          "opponent_position": 19,
+          "score": "2-0",
+          "T": 20.0,
+          "TA": 6.0,
+          "TR": 8.0,
+          "TAR": 1.0,
+          "red_card": false,
+          "red_card_fallback": false,
+          "red_card_players": []
+        },
         {
           "date": "2026-12-26",
           "venue": "A",
           "opponent": "Tottenham",
-          "opponent_position": 11,
+          "opponent_position": 12,
           "score": "0-1",
           "T": 11.0,
           "TA": 3.0,
@@ -5849,7 +5341,7 @@
           "date": "2026-12-19",
           "venue": "H",
           "opponent": "Coventry",
-          "opponent_position": 16,
+          "opponent_position": 17,
           "score": "1-1",
           "T": 22.0,
           "TA": 8.0,
@@ -5863,26 +5355,12 @@
           "date": "2026-12-05",
           "venue": "H",
           "opponent": "Hull",
-          "opponent_position": 9,
+          "opponent_position": 11,
           "score": "0-2",
           "T": 24.0,
           "TA": 8.0,
           "TR": 6.0,
           "TAR": 4.0,
-          "red_card": false,
-          "red_card_fallback": false,
-          "red_card_players": []
-        },
-        {
-          "date": "2026-12-02",
-          "venue": "H",
-          "opponent": "Brighton",
-          "opponent_position": 3,
-          "score": "0-0",
-          "T": 13.0,
-          "TA": 4.0,
-          "TR": 15.0,
-          "TAR": 3.0,
           "red_card": false,
           "red_card_fallback": false,
           "red_card_players": []
@@ -5893,7 +5371,7 @@
           "date": "2026-12-26",
           "venue": "H",
           "opponent": "Leeds",
-          "opponent_position": 6,
+          "opponent_position": 5,
           "score": "2-0",
           "T": 19.0,
           "TA": 6.0,
@@ -5907,7 +5385,7 @@
           "date": "2026-12-13",
           "venue": "A",
           "opponent": "Coventry",
-          "opponent_position": 16,
+          "opponent_position": 17,
           "score": "6-0",
           "T": 17.0,
           "TA": 8.0,
@@ -5947,10 +5425,10 @@
         }
       ],
       "home_averages": {
-        "T": 17.5,
-        "TA": 5.75,
-        "TR": 10.5,
-        "TAR": 3.5
+        "T": 19.25,
+        "TA": 6.25,
+        "TR": 8.75,
+        "TAR": 3.0
       },
       "away_averages": {
         "T": 18.0,
@@ -5986,10 +5464,10 @@
       ],
       "home_components": {
         "current_form": {
-          "T": 17.5,
-          "TA": 5.75,
-          "TR": 10.5,
-          "TAR": 3.5
+          "T": 19.25,
+          "TA": 6.25,
+          "TR": 8.75,
+          "TAR": 3.0
         },
         "same_venue_h2h": {
           "T": 20.0,
@@ -6017,20 +5495,20 @@
         }
       },
       "components": {
-        "T1": 35.5,
-        "TA1": 12.0,
+        "T1": 37.25,
+        "TA1": 12.5,
         "T2": 27.0,
         "TA2": 13.0,
         "T3": 28.0,
         "TA3": 12.5
       },
       "forecasts": {
-        "home_shots": 18.0,
+        "home_shots": 18.583333333333332,
         "away_shots": 12.166666666666666,
-        "combined_shots": 30.166666666666668,
-        "home_sot": 7.083333333333333,
+        "combined_shots": 30.75,
+        "home_sot": 7.25,
         "away_sot": 5.416666666666667,
-        "combined_sot": 12.5
+        "combined_sot": 12.666666666666666
       }
     },
     {
@@ -6039,7 +5517,7 @@
       "league_name": "La Liga",
       "kickoff_utc": "2027-01-02T17:30:00+00:00",
       "kickoff_et": "2027-01-02T12:30:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Real Sociedad",
       "away_team": "Osasuna",
@@ -6254,7 +5732,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2027-01-02T20:00:00+00:00",
       "kickoff_et": "2027-01-02T15:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lorient",
       "away_team": "Auxerre",
@@ -6469,7 +5947,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2027-01-02T20:00:00+00:00",
       "kickoff_et": "2027-01-02T15:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Monaco",
       "away_team": "Nice",
@@ -6684,7 +6162,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2027-01-02T20:00:00+00:00",
       "kickoff_et": "2027-01-02T15:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Toulouse",
       "away_team": "Angers",
@@ -6899,7 +6377,7 @@
       "league_name": "La Liga",
       "kickoff_utc": "2027-01-03T13:00:00+00:00",
       "kickoff_et": "2027-01-03T08:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Villarreal",
       "away_team": "Sevilla",
@@ -7114,7 +6592,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2027-01-03T14:00:00+00:00",
       "kickoff_et": "2027-01-03T09:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Como",
       "away_team": "Lecce",
@@ -7329,7 +6807,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2027-01-03T14:00:00+00:00",
       "kickoff_et": "2027-01-03T09:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Udinese",
       "away_team": "Atalanta",
@@ -7544,7 +7022,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2027-01-03T16:15:00+00:00",
       "kickoff_et": "2027-01-03T11:15:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Lille",
       "away_team": "Strasbourg",
@@ -7759,7 +7237,7 @@
       "league_name": "Ligue 1",
       "kickoff_utc": "2027-01-03T16:15:00+00:00",
       "kickoff_et": "2027-01-03T11:15:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Paris FC",
       "away_team": "Le Havre",
@@ -7974,7 +7452,7 @@
       "league_name": "Serie A",
       "kickoff_utc": "2027-01-03T17:00:00+00:00",
       "kickoff_et": "2027-01-03T12:00:00-05:00",
-      "data_cutoff_et": "2026-12-29T17:33:53.320319-05:00",
+      "data_cutoff_et": "2027-01-01T17:58:55.196940-05:00",
       "previous_season_label": "2025-26",
       "home_team": "Parma Calcio 1913",
       "away_team": "Napoli",
